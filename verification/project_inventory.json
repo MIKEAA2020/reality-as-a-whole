@@ -1,10 +1,10 @@
 {
   "scope": "root and research Markdown; supplied transcripts and verification assets excluded",
   "note": "Risk phrases flag text for review, not falsity. Literal link scan does not validate anchors.",
-  "document_count": 929,
-  "bytes": 12163489,
-  "line_count": 109818,
-  "document_count_with_risk_phrases": 881,
+  "document_count": 931,
+  "bytes": 12180833,
+  "line_count": 109914,
+  "document_count_with_risk_phrases": 883,
   "broken_local_link_count": 0,
   "broken_local_links": [],
   "documents": [
@@ -5882,9 +5882,9 @@
     },
     {
       "path": "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
-      "sha256": "8583f18bf96a24f2c362bd9cea7a13c468fde941c68e8f620aaf8fd4f175e9b1",
-      "bytes": 5077,
-      "lines": 21,
+      "sha256": "379f199efe4be9692188dba980fc06b930a74377dc3fc2dc2e3ee7843c8d5d06",
+      "bytes": 5321,
+      "lines": 23,
       "title": "Fischer quantum-chaos supplement: supplied-file follow-up",
       "headings": [
         "Fischer quantum-chaos supplement: supplied-file follow-up",
@@ -5893,34 +5893,91 @@
         "Programme significance and limits"
       ],
       "local_links": [
+        "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
         "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "sources/uploads/41567_2025_3144_MOESM1_ESM.pdf",
         "STRUCTURAL_EXPERIENTIAL_INTELLIGIBILITY_TWO_PAPER_AUDIT.md",
         "BELL_PREPARATION_AND_CORRELATOR_IDENTIFICATION_GATE.md"
       ],
       "risk_phrase_lines": [
-        16,
-        21
+        18,
+        23
+      ]
+    },
+    {
+      "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
+      "sha256": "ecb4a5f705074add2ed79d030119a991d2c5603b621130db7e450621aa80c3cf",
+      "bytes": 7707,
+      "lines": 44,
+      "title": "Delegation: Fischer quantum-chaos data and code",
+      "headings": [
+        "Delegation: Fischer quantum-chaos data and code",
+        "Objective and provenance",
+        "1. Inventory and safety",
+        "2. First reproducibility check: restricted exact benchmark",
+        "3. Noise-model discrepancy: distinguish evidence from algebra",
+        "4. Deliverables to return here"
+      ],
+      "local_links": [
+        "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
+        "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
+        "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md"
+      ],
+      "risk_phrase_lines": [
+        15,
+        23,
+        29,
+        35,
+        44
       ]
     },
     {
       "path": "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
-      "sha256": "af470bc59135fdbc679cb4510d77e137b2dcb5792cecffe690b6d9a03c848709",
-      "bytes": 3642,
-      "lines": 19,
+      "sha256": "8607f733ecc32db6984258eb9331f0267aa792897f50c321084a7ada6889b8f8",
+      "bytes": 5223,
+      "lines": 27,
       "title": "Fischer data and code: supplied GitHub release",
       "headings": [
         "Fischer data and code: supplied GitHub release",
         "What the release identifies",
+        "Extracted-folder continuation",
+        "Dropbox follow-up",
         "What failed and what has not been done",
         "Practical route forward"
       ],
       "local_links": [
+        "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
         "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md"
       ],
       "risk_phrase_lines": [
         7,
-        19
+        27
+      ]
+    },
+    {
+      "path": "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
+      "sha256": "dba06567923efadd0f3edcf890b0f19f7b7889a1177330ea3f346a73fe4b7cc0",
+      "bytes": 7288,
+      "lines": 38,
+      "title": "Fischer shared tensor-network data: first bounded check",
+      "headings": [
+        "Fischer shared tensor-network data: first bounded check",
+        "What the shared folder supplied",
+        "1. The important factor-of-two convention",
+        "2. What is needed for the planned S15 data check",
+        "3. Verification"
+      ],
+      "local_links": [
+        "sources/external/fischer_2026_share",
+        "verification/fischer_shared_tn_benchmark.csv",
+        "verification/fischer_shared_tn_benchmark.py",
+        "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
+        "verification/fischer_shared_tn_benchmark_test.py"
+      ],
+      "risk_phrase_lines": [
+        13,
+        30,
+        38
       ]
     },
     {
@@ -6529,9 +6586,9 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "sha256": "63b7ade94df9d558e8805c768506d0bfb7da2f9d8a028ac6d5a734278aafee73",
-      "bytes": 250226,
-      "lines": 1891,
+      "sha256": "cc3825305c7625597b107be47b00933a4460a319be3154b022eb6e6738789a51",
+      "bytes": 250750,
+      "lines": 1895,
       "title": "Framework source register and coverage",
       "headings": [
         "Framework source register and coverage",
@@ -6727,7 +6784,9 @@
         "FIRST_PERSONAL_GIVENNESS_AND_FIELD_INDIVIDUATION_AUDIT.md",
         "FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md",
         "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
+        "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
         "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
+        "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
         "FIXED_GAP_SOURCE_CLOCK.md",
         "FLOATINGPRAGMA_FRAMEWORK_GAP_ASSESSMENT.md",
         "FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md",
@@ -7699,6 +7758,8 @@
         "verification/finite_tetrahedral_zero_reference_test.py",
         "verification/finite_turning_counter.py",
         "verification/finite_winding_noise.py",
+        "verification/fischer_shared_tn_benchmark.py",
+        "verification/fischer_shared_tn_benchmark_test.py",
         "verification/fixed_gap_source_clock.py",
         "verification/formalization_review_tracker_test.py",
         "verification/foundation_battery_report_spotcheck.py",
@@ -8415,32 +8476,32 @@
         91,
         101,
         185,
-        250,
-        299,
-        333,
-        363,
-        411,
-        415,
-        446,
-        515,
-        616,
-        636,
-        649,
-        652,
-        653,
-        759,
-        763,
-        790,
-        795,
-        808,
-        811,
-        837,
-        889,
-        926,
-        935,
-        938,
-        941,
-        1016
+        252,
+        301,
+        335,
+        365,
+        413,
+        417,
+        448,
+        517,
+        618,
+        638,
+        651,
+        654,
+        655,
+        761,
+        765,
+        792,
+        797,
+        810,
+        813,
+        839,
+        891,
+        928,
+        937,
+        940,
+        943,
+        1018
       ]
     },
     {

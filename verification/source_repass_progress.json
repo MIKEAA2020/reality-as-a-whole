@@ -3425,7 +3425,26 @@
     {
       "path": "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
       "kind": "authored root document",
-      "sha256": "8583f18bf96a24f2c362bd9cea7a13c468fde941c68e8f620aaf8fd4f175e9b1",
+      "sha256": "379f199efe4be9692188dba980fc06b930a74377dc3fc2dc2e3ee7843c8d5d06",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
+      "kind": "authored root document",
+      "sha256": "ecb4a5f705074add2ed79d030119a991d2c5603b621130db7e450621aa80c3cf",
       "stages": {
         "audit": {
           "status": "unassessed_in_this_repass",
@@ -3444,7 +3463,26 @@
     {
       "path": "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
       "kind": "authored root document",
-      "sha256": "af470bc59135fdbc679cb4510d77e137b2dcb5792cecffe690b6d9a03c848709",
+      "sha256": "8607f733ecc32db6984258eb9331f0267aa792897f50c321084a7ada6889b8f8",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
+      "kind": "authored root document",
+      "sha256": "dba06567923efadd0f3edcf890b0f19f7b7889a1177330ea3f346a73fe4b7cc0",
       "stages": {
         "audit": {
           "status": "unassessed_in_this_repass",
@@ -3653,7 +3691,7 @@
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
       "kind": "authored root document",
-      "sha256": "b6df76438860e3c039c48e9758dcefaf67de7a973a3500ad81d7a1745a26463f",
+      "sha256": "cc3825305c7625597b107be47b00933a4460a319be3154b022eb6e6738789a51",
       "stages": {
         "audit": {
           "status": "unassessed_in_this_repass",
@@ -18121,6 +18159,196 @@
       "path": "sources/external/dcmlab-consonance/bowling2018_consonance.tsv",
       "kind": "external source artifact",
       "sha256": "d2d47991ca051c05ac556d55a35969af0a9de21219a60104a6093f5e4caceacc",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/51q_h600_s1500.csv",
+      "kind": "external source artifact",
+      "sha256": "23422a7939482b77c1d69fb8a986da7f7a83112f0f69e2b46697f43a7f5d1151",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/71q_h600_s1500.csv",
+      "kind": "external source artifact",
+      "sha256": "cb0d4b749bb65d5d684bf7552201f66a7b92c546b2a85648958a8826cd9f91a6",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/91q_h600_s1500.csv",
+      "kind": "external source artifact",
+      "sha256": "1e25c4855190c2260f68aaf5605f1b50d5cf5161fb01195b838bcc5627807474",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/README.md",
+      "kind": "external source artifact",
+      "sha256": "b3c278a18eee3e478e6853ac8ffbfb6a057576c7e9f8f3c0d0a48970688f5b99",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/README_raw_data.ipynb",
+      "kind": "external source artifact",
+      "sha256": "de5ae2eba294151ed0de9d3fd0f1f3224381935551b791f4d6371292e5534d23",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/get_circuit.jl",
+      "kind": "external source artifact",
+      "sha256": "9661f597ef43c98af25463818a245cfd05311d6feda4bd5e50f50b23745f360f",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/heisenberg_noiseless.jl",
+      "kind": "external source artifact",
+      "sha256": "033dff67be5a6a872b3ab018be73f4396776a08c2e31d5b3c43e426a0dc63313",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/heisenberg_noisy.jl",
+      "kind": "external source artifact",
+      "sha256": "f6e58546de3046cbb8f74333c7405b32c44ff1d439a94ee18d50a1c9e73c0233",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/schroedinger_noiseless.jl",
+      "kind": "external source artifact",
+      "sha256": "3ae10b19b524a885d1e8ecad515f6ff199bfdb4a791e47a0226dfa7fecc3ab80",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/simulation.jl",
+      "kind": "external source artifact",
+      "sha256": "5a7650c4e503a6aae88ca582a75ebe3d9a8c825ee8926ef8efb0f0101654de27",
       "stages": {
         "audit": {
           "status": "unassessed_in_this_repass",

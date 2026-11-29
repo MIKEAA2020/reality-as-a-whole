@@ -1,7 +1,7 @@
 {
   "scope": "Tracked plus non-ignored untracked files present at generation, excluding this manifest itself; no claim of semantic audit.",
-  "base_head": "46dd7ca1a92466d2a0af53bca6190fc884eea864",
-  "file_count": 2563,
+  "base_head": "86e66e46d700b874674eb2ac8c8ad6bcc14271ad",
+  "file_count": 2578,
   "files": [
     {
       "path": ".gitattributes",
@@ -915,13 +915,23 @@
     },
     {
       "path": "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
-      "bytes": 5077,
-      "sha256": "8583f18bf96a24f2c362bd9cea7a13c468fde941c68e8f620aaf8fd4f175e9b1"
+      "bytes": 5321,
+      "sha256": "379f199efe4be9692188dba980fc06b930a74377dc3fc2dc2e3ee7843c8d5d06"
+    },
+    {
+      "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
+      "bytes": 7707,
+      "sha256": "ecb4a5f705074add2ed79d030119a991d2c5603b621130db7e450621aa80c3cf"
     },
     {
       "path": "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
-      "bytes": 3642,
-      "sha256": "af470bc59135fdbc679cb4510d77e137b2dcb5792cecffe690b6d9a03c848709"
+      "bytes": 5223,
+      "sha256": "8607f733ecc32db6984258eb9331f0267aa792897f50c321084a7ada6889b8f8"
+    },
+    {
+      "path": "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
+      "bytes": 7288,
+      "sha256": "dba06567923efadd0f3edcf890b0f19f7b7889a1177330ea3f346a73fe4b7cc0"
     },
     {
       "path": "FIXED_GAP_SOURCE_CLOCK.md",
@@ -975,8 +985,8 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "bytes": 250226,
-      "sha256": "63b7ade94df9d558e8805c768506d0bfb7da2f9d8a028ac6d5a734278aafee73"
+      "bytes": 250750,
+      "sha256": "cc3825305c7625597b107be47b00933a4460a319be3154b022eb6e6738789a51"
     },
     {
       "path": "FRAMEWORK_SUPPORTING_AUDIT_AND_BATTERY.md",
@@ -5649,6 +5659,56 @@
       "sha256": "d2d47991ca051c05ac556d55a35969af0a9de21219a60104a6093f5e4caceacc"
     },
     {
+      "path": "sources/external/fischer_2026_share/51q_h600_s1500.csv",
+      "bytes": 9374,
+      "sha256": "23422a7939482b77c1d69fb8a986da7f7a83112f0f69e2b46697f43a7f5d1151"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/71q_h600_s1500.csv",
+      "bytes": 8236,
+      "sha256": "cb0d4b749bb65d5d684bf7552201f66a7b92c546b2a85648958a8826cd9f91a6"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/91q_h600_s1500.csv",
+      "bytes": 5329,
+      "sha256": "1e25c4855190c2260f68aaf5605f1b50d5cf5161fb01195b838bcc5627807474"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/README.md",
+      "bytes": 6330,
+      "sha256": "b3c278a18eee3e478e6853ac8ffbfb6a057576c7e9f8f3c0d0a48970688f5b99"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/README_raw_data.ipynb",
+      "bytes": 221127,
+      "sha256": "de5ae2eba294151ed0de9d3fd0f1f3224381935551b791f4d6371292e5534d23"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/get_circuit.jl",
+      "bytes": 12023,
+      "sha256": "9661f597ef43c98af25463818a245cfd05311d6feda4bd5e50f50b23745f360f"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/heisenberg_noiseless.jl",
+      "bytes": 1706,
+      "sha256": "033dff67be5a6a872b3ab018be73f4396776a08c2e31d5b3c43e426a0dc63313"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/heisenberg_noisy.jl",
+      "bytes": 2102,
+      "sha256": "f6e58546de3046cbb8f74333c7405b32c44ff1d439a94ee18d50a1c9e73c0233"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/schroedinger_noiseless.jl",
+      "bytes": 1804,
+      "sha256": "3ae10b19b524a885d1e8ecad515f6ff199bfdb4a791e47a0226dfa7fecc3ab80"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/simulation.jl",
+      "bytes": 2697,
+      "sha256": "5a7650c4e503a6aae88ca582a75ebe3d9a8c825ee8926ef8efb0f0101654de27"
+    },
+    {
       "path": "sources/external/incondata-bowling2018/DESCRIPTION",
       "bytes": 548,
       "sha256": "4a08e6f53d81ee6e04b24ed3fa61acc5fe6a9259f836fc48f31db282a78c1c38"
@@ -7409,6 +7469,21 @@
       "sha256": "675a567c48697d7ff2dabf4d6afcce0babfeb67fd8c6db4509cd173e5ea4bf92"
     },
     {
+      "path": "verification/fischer_shared_tn_benchmark.csv",
+      "bytes": 1676,
+      "sha256": "b65b9813c566badd1dc7893dea3dfd4892753a5516ca25044ea2c4b938710783"
+    },
+    {
+      "path": "verification/fischer_shared_tn_benchmark.py",
+      "bytes": 2788,
+      "sha256": "181bde860a9958eb4449a27e34542f62c9553429191577362f8b18bba9c8a438"
+    },
+    {
+      "path": "verification/fischer_shared_tn_benchmark_test.py",
+      "bytes": 1933,
+      "sha256": "411159e85cec19432cc463864470fc13054a288b93671ab401197309296b91fe"
+    },
+    {
       "path": "verification/fixed_gap_source_clock.json",
       "bytes": 8956,
       "sha256": "59314bfd8c49d3037900f1944a03ebc73f12da55c59775330d12cc7d7a298f23"
@@ -7510,13 +7585,13 @@
     },
     {
       "path": "verification/formalization_review_progress.json",
-      "bytes": 504836,
-      "sha256": "27a13c041a0e8b79c2a333ba8b2b178b75866c1de4d2606b97bb4a1129ef3fdd"
+      "bytes": 507542,
+      "sha256": "8f6a3d92881112d48f46c8e9c8125c1075dba287ceede67ae4a6214c3370a991"
     },
     {
       "path": "verification/formalization_review_receipts.json",
-      "bytes": 45158,
-      "sha256": "47890a0b33bc3e5e208d47824492ec43b43591239c33195eec16c0ab4fd8abee"
+      "bytes": 46697,
+      "sha256": "427e0d53623e02fc237c1954da1e6a0a02633af30f84469dab7311346a57dbf6"
     },
     {
       "path": "verification/formalization_review_tracker_test.py",
@@ -9250,8 +9325,8 @@
     },
     {
       "path": "verification/project_inventory.json",
-      "bytes": 1213344,
-      "sha256": "2579b0108037fff5adf41d53463e95c5f72e67ad2a80fe332f776e2a4c2994d0"
+      "bytes": 1216488,
+      "sha256": "50a522651a634d547d79c9c8f115d89d2aa2d92679fdeaa8a3468168cdc707d4"
     },
     {
       "path": "verification/project_inventory.py",
@@ -10430,8 +10505,8 @@
     },
     {
       "path": "verification/source_repass_progress.json",
-      "bytes": 579382,
-      "sha256": "0565cb508dd4e86c319279e16ca7a169a9f7d51b21461e1016513256e3c0b1fa"
+      "bytes": 586005,
+      "sha256": "960a5f7d0386dc16a29f67929f4a5ee6746a50462c0888a8e29b829a51a77295"
     },
     {
       "path": "verification/source_repass_tracker_test.py",

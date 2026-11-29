@@ -40,3 +40,5 @@ Where raw sample organization permits, quantify uncertainty preserving the 256 r
 Best transfer back: attach or put in the connected Dropbox the report, member listing, relevant README, short script, and small data extract (prefer individually readable files under 25 MB). The current sandbox cannot reach GitHub release-asset redirect hosts; posting another release ZIP will not solve that access restriction. Do not delete or overwrite the source data.
 
 **Dropbox access update:** the shared 1.45 GB ZIP is visible as metadata, but exceeds the connector's 100 MiB download-file limit. Return extracted individual files or a small readable analysis package, not only a link to the ZIP. See [access status](FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md).
+
+**Shared-folder continuation:** the user-supplied README documents `h_stored=2h_paper`; partial precomputed simulation comparisons and exact remaining data needs are recorded in [the TN benchmark audit](FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md). The raw hardware and mitigation analysis has not yet been performed.

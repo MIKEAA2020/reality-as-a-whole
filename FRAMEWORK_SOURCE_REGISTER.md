@@ -4,8 +4,8 @@
 
 ## Scope
 
-- 886 root Markdown documents including this register; 43 research Markdown documents.
-- 69 original uploaded files, including provenance metadata; 860 verification Python scripts.
+- 888 root Markdown documents including this register; 43 research Markdown documents.
+- 69 original uploaded files, including provenance metadata; 862 verification Python scripts.
 - The [complete machine-readable file manifest](verification/framework_inventory_manifest.json) covers tracked and non-ignored untracked files at generation time, with hashes, except the manifest itself. Runtime environments, ignored caches and untracked temporary external material are outside its scope.
 - [Markdown inventory and broken literal links](verification/project_inventory.json) is a separate mechanical check. Neither inventory is a semantic proof audit.
 
@@ -194,7 +194,9 @@ Alphabetical order is not an endorsement or a precedence rule. Titles may themse
 - [FIRST_PERSONAL_GIVENNESS_AND_FIELD_INDIVIDUATION_AUDIT.md](FIRST_PERSONAL_GIVENNESS_AND_FIELD_INDIVIDUATION_AUDIT.md) — First-personal givenness and the individuation of fields
 - [FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md](FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md) — First-person positive evidence: a less demanding test, and its limit
 - [FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md](FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md) — Fischer quantum-chaos supplement: supplied-file follow-up
+- [FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md](FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md) — Delegation: Fischer quantum-chaos data and code
 - [FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md](FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md) — Fischer data and code: supplied GitHub release
+- [FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md](FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md) — Fischer shared tensor-network data: first bounded check
 - [FIXED_GAP_SOURCE_CLOCK.md](FIXED_GAP_SOURCE_CLOCK.md) — Fixed-gap relational readout with a finite energy reservoir
 - [FLOATINGPRAGMA_FRAMEWORK_GAP_ASSESSMENT.md](FLOATINGPRAGMA_FRAMEWORK_GAP_ASSESSMENT.md) — Can FloatingPragma reduce the framework's remaining gaps?
 - [FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md](FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md) — Formalization review: scope, receipts and remaining work
@@ -1180,6 +1182,8 @@ Passing a script checks its encoded model or assertions only; historical closure
 - [verification/finite_tetrahedral_zero_reference_test.py](verification/finite_tetrahedral_zero_reference_test.py)
 - [verification/finite_turning_counter.py](verification/finite_turning_counter.py)
 - [verification/finite_winding_noise.py](verification/finite_winding_noise.py)
+- [verification/fischer_shared_tn_benchmark.py](verification/fischer_shared_tn_benchmark.py)
+- [verification/fischer_shared_tn_benchmark_test.py](verification/fischer_shared_tn_benchmark_test.py)
 - [verification/fixed_gap_source_clock.py](verification/fixed_gap_source_clock.py)
 - [verification/formalization_review_tracker_test.py](verification/formalization_review_tracker_test.py)
 - [verification/foundation_battery_report_spotcheck.py](verification/foundation_battery_report_spotcheck.py)

@@ -8,6 +8,10 @@ The original authors' [Figshare dataset](https://doi.org/10.6084/m9.figshare.290
 
 GitHub's API currently reports a 2026-11-28 release timestamp, later than the session's trusted 2026-10-31 date. The release and its metadata have been observed by the tool, but that timestamp does not establish publication as of the trusted date; do not silently use it as contemporaneous historical evidence.
 
+## Extracted-folder continuation
+
+The user subsequently shared an extracted Dropbox folder. Relevant small CSV tables, readmes and selected code were successfully transferred, and the 71-qubit precomputed TN output was compared with the analytic reference in [the shared-data audit](FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md). The folder did not list raw shots or experimental mitigation outputs; that experimental analysis remains open.
+
 ## Dropbox follow-up
 
 The user supplied a Dropbox shared link to `paper_data_and_code.zip`. The enabled Dropbox connector successfully returned the filename and **1,454,244,072-byte** size, again matching both published archive listings. This share-link metadata did not include a content hash, so it still does not prove byte identity. The connector refused to read the ZIP because its limit for returned download files is **104,857,600 bytes (100 MiB)**; a temporary link could not be minted because the connected account was not the owner of that share. The Dropbox web preview said the file must be smaller to load there, and direct sandbox access to Dropbox failed. Thus the archive has still not been listed, downloaded, hashed or analyzed here. The tool reported a modification timestamp later than the session's trusted date; no chronology is inferred from it. The shared-link token is deliberately not copied into this public repository.
