@@ -2,7 +2,7 @@
   "scope": "Tracked and non-ignored files with .md, .py, .m, .txt or .pdf suffixes; an overinclusive file-level queue, not an enumeration of distinct theorems. Other files, ignored caches and absent originals are not reviewed by this tracker.",
   "semantics": "not_rechecked_in_this_sweep does not erase prior audits. selected_claims_reviewed means only the listed scope, not a complete file audit. A reviewed-file or evidence hash change marks the receipt stale; tests are not independent proof.",
   "counts": {
-    "not_rechecked_in_this_sweep": 1944,
+    "not_rechecked_in_this_sweep": 1946,
     "selected_claims_reviewed": 48
   },
   "records": [
@@ -469,7 +469,7 @@
     },
     {
       "path": "CLAUDE_TIME_TIMEOUT_AND_SOURCE_ACCESS_STATUS.md",
-      "sha256": "21a7dfbae74544893574b73362b102c8d88afbcf7a707d4063c7323eb7beed2b",
+      "sha256": "47ab1131faee1cc4d58d6db062484d79af570efd8805615c1c424f07c70e6dcb",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -1116,6 +1116,12 @@
       "receipt": null
     },
     {
+      "path": "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
+      "sha256": "a3c0ba0ecd8d9e7fc0e97c50babf9d454ce98ff2132b812af6c0b76e0611d2db",
+      "status": "not_rechecked_in_this_sweep",
+      "receipt": null
+    },
+    {
       "path": "FIXED_GAP_SOURCE_CLOCK.md",
       "sha256": "ef5e9de196aa2bd8ee98286d0a63ef38e85a3f500c839a724dd74615003cc7d4",
       "status": "not_rechecked_in_this_sweep",
@@ -1129,7 +1135,7 @@
     },
     {
       "path": "FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md",
-      "sha256": "5172ce52253bf097979969e11b102ae18d4a9fab7205327b8b69b4c0646e5519",
+      "sha256": "2c9423d5c5a6d96a478dedda117cea697b46c33601b115183dbce2489c9c39c5",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -1177,7 +1183,7 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "sha256": "1baf0c8ee5c815dc7e18c56127d0a317103faf7e984a458ac29b4f0f50d11cd9",
+      "sha256": "c9b26db25bee089d65fcecb572e508521ee3915667a5ca26e5aa340ad3fd1caf",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -3049,7 +3055,7 @@
     },
     {
       "path": "SOURCE_ACCESS_AND_READING_LIMITS.md",
-      "sha256": "412c37336eb88dcc6e858a7fad40080d69ef1fe9de762262436d135f834cc6e4",
+      "sha256": "8f1577f145e96acee88793162144ec1c9471ff8955a4996a112aceada1e554a3",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -3151,7 +3157,7 @@
     },
     {
       "path": "STRUCTURAL_EXPERIENTIAL_INTELLIGIBILITY_TWO_PAPER_AUDIT.md",
-      "sha256": "7488f0e2f0dcd65a0e2503c7356f99dbe134c293f19d2ba864c5d0effa0ebfd6",
+      "sha256": "649a9f0a45ad948197782d50bbdcdd28874facb1224b526c9d16953de73a4ded",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -6870,6 +6876,12 @@
     {
       "path": "sources/uploads/1207.1395v1.pdf",
       "sha256": "22e3f74c70f186a447f416e5646b2acf8746f3926ccef5ca1dd2f1e4efa3a42f",
+      "status": "not_rechecked_in_this_sweep",
+      "receipt": null
+    },
+    {
+      "path": "sources/uploads/41567_2025_3144_MOESM1_ESM.pdf",
+      "sha256": "c11247c1057445a4d7f63f68bee8298693f94a8eaf65e897708b2c0da6d866c1",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },

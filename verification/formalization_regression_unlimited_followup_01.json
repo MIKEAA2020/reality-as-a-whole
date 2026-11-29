@@ -1,0 +1,60 @@
+{
+  "scope": "Five requested originally timed-out modules run sequentially without a per-module timeout, in separate processes. Execution is not a substantive proof audit.",
+  "per_module_timeout": null,
+  "results": [
+    {
+      "file": "verification/zero_relational_link_symmetry_test.py",
+      "sha256": "6493aa56706de74143de3e7f834bd32ba045c32dafb228361850ad8badf47797",
+      "status": "passed",
+      "tests_run": 7,
+      "exit_code": 0,
+      "seconds": 35.188,
+      "output_tail": "test_actual_coherent_clock_cross_term_matches_for_both_weights (verification.zero_relational_link_symmetry_test.RelationalLinkSymmetryTests.test_actual_coherent_clock_cross_term_matches_for_both_weights) ... ok\ntest_actual_record_pair_clock_states_are_frame_gauge_invariant (verification.zero_relational_link_symmetry_test.RelationalLinkSymmetryTests.test_actual_record_pair_clock_states_are_frame_gauge_invariant) ... ok\ntest_full_support_gauge_invariant_weights_leave_band_masses (verification.zero_relational_link_symmetry_test.RelationalLinkSymmetryTests.test_full_support_gauge_invariant_weights_leave_band_masses) ... ok\ntest_independent_frame_gauge_preserves_true_angle (verification.zero_relational_link_symmetry_test.RelationalLinkSymmetryTests.test_independent_frame_gauge_preserves_true_angle) ... ok\ntest_nonuniform_state_can_be_invariant_under_conjugate_action (verification.zero_relational_link_symmetry_test.RelationalLinkSymmetryTests.test_nonuniform_state_can_be_invariant_under_conjugate_action) ... ok\ntest_orbits_are_exactly_labeled_by_relative_angle (verification.zero_relational_link_symmetry_test.RelationalLinkSymmetryTests.test_orbits_are_exactly_labeled_by_relative_angle) ... ok\ntest_radial_flow_preserves_spherical_norm_and_commutes_with_common_rotation (verification.zero_relational_link_symmetry_test.RelationalLinkSymmetryTests.test_radial_flow_preserves_spherical_norm_and_commutes_with_common_rotation) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 34.447s\n\nOK\n"
+    },
+    {
+      "file": "verification/zero_relational_laplacian_test.py",
+      "sha256": "c7e42f0de71d504d465acb2179f1c4929422106adf73410ca4aad78e95fdd1fb",
+      "status": "passed",
+      "tests_run": 8,
+      "exit_code": 0,
+      "seconds": 83.832,
+      "output_tail": "test_different_positive_zero_ground_compatible_with_same_coarse_bins (verification.zero_relational_laplacian_test.RelationalLaplacianTests.test_different_positive_zero_ground_compatible_with_same_coarse_bins) ... ok\ntest_finite_spherical_laplacian_and_exact_spectrum (verification.zero_relational_laplacian_test.RelationalLaplacianTests.test_finite_spherical_laplacian_and_exact_spectrum) ... ok\ntest_heat_selector_is_positive_unique_and_scale_free (verification.zero_relational_laplacian_test.RelationalLaplacianTests.test_heat_selector_is_positive_unique_and_scale_free) ... ok\ntest_old_type_reflection_does_not_commute_with_free_kinetic (verification.zero_relational_laplacian_test.RelationalLaplacianTests.test_old_type_reflection_does_not_commute_with_free_kinetic) ... ok\ntest_one_sided_rotation_fails_to_preserve_gauge_singlets (verification.zero_relational_laplacian_test.RelationalLaplacianTests.test_one_sided_rotation_fails_to_preserve_gauge_singlets) ... ok\ntest_original_echo_pair_has_zero_dressed_kinetic (verification.zero_relational_laplacian_test.RelationalLaplacianTests.test_original_echo_pair_has_zero_dressed_kinetic) ... ok\ntest_symmetrized_kinetic_keeps_uniform_state_and_type_swap (verification.zero_relational_laplacian_test.RelationalLaplacianTests.test_symmetrized_kinetic_keeps_uniform_state_and_type_swap) ... ok\ntest_type_swap_commutator_on_original_constrained_record_subspace (verification.zero_relational_laplacian_test.RelationalLaplacianTests.test_type_swap_commutator_on_original_constrained_record_subspace) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 83.457s\n\nOK\n"
+    },
+    {
+      "file": "verification/zero_quantum_angular_echo_test.py",
+      "sha256": "7aab2c648c4d33896f11b438d4696452a02b25ed87b456e3205923448d5b8c1e",
+      "status": "passed",
+      "tests_run": 6,
+      "exit_code": 0,
+      "seconds": 80.332,
+      "output_tail": "test_actual_full_quality_operator_failure_and_repair (verification.zero_quantum_angular_echo_test.QuantumAngularEchoTests.test_actual_full_quality_operator_failure_and_repair) ... ok\ntest_all_16_quantum_sources_match_record_distribution_and_swap (verification.zero_quantum_angular_echo_test.QuantumAngularEchoTests.test_all_16_quantum_sources_match_record_distribution_and_swap) ... ok\ntest_coherent_angular_record_passes_through_full_echo_and_return (verification.zero_quantum_angular_echo_test.QuantumAngularEchoTests.test_coherent_angular_record_passes_through_full_echo_and_return) ... ok\ntest_old_pure_sector_loses_coherence_when_angular_record_traced (verification.zero_quantum_angular_echo_test.QuantumAngularEchoTests.test_old_pure_sector_loses_coherence_when_angular_record_traced) ... ok\ntest_refinements_share_one_piecewise_constant_l2_wavefunction (verification.zero_quantum_angular_echo_test.QuantumAngularEchoTests.test_refinements_share_one_piecewise_constant_l2_wavefunction) ... ok\ntest_reflection_and_midpoint_sphere_measure (verification.zero_quantum_angular_echo_test.QuantumAngularEchoTests.test_reflection_and_midpoint_sphere_measure) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 80.103s\n\nOK\n"
+    },
+    {
+      "file": "verification/zero_ownership_report_bridge_test.py",
+      "sha256": "9a3c8c3f379d2ee1ef4b998ed0462d542c80b622046d2328ecb14a3aedd95058",
+      "status": "passed",
+      "tests_run": 9,
+      "exit_code": 0,
+      "seconds": 52.688,
+      "output_tail": "test_active_sector_exchange_breaks_b_dependent_owner_covariance (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_active_sector_exchange_breaks_b_dependent_owner_covariance) ... ok\ntest_dressed_record_and_constrained_pair_transform_together (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_dressed_record_and_constrained_pair_transform_together) ... ok\ntest_hybrid_rules_on_entire_reduced_clock_and_symmetries (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_hybrid_rules_on_entire_reduced_clock_and_symmetries) ... ok\ntest_hypothetical_equal_subject_census_does_not_recover_physical_weights (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_hypothetical_equal_subject_census_does_not_recover_physical_weights) ... ok\ntest_new_saved_record_breaks_bare_type_swap_but_dressing_repairs_it (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_new_saved_record_breaks_bare_type_swap_but_dressing_repairs_it) ... ok\ntest_noise_channel_is_a_complete_physical_instrument (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_noise_channel_is_a_complete_physical_instrument) ... ok\ntest_noisy_bridge_is_discriminating_only_with_a_truth_interface (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_noisy_bridge_is_discriminating_only_with_a_truth_interface) ... ok\ntest_retained_report_decoheres_b_then_full_unitary_reset_recovers_state (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_retained_report_decoheres_b_then_full_unitary_reset_recovers_state) ... ok\ntest_reversible_comparison_is_real_echo_R_and_B_report (verification.zero_ownership_report_bridge_test.OwnershipReportBridgeTests.test_reversible_comparison_is_real_echo_R_and_B_report) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 52.443s\n\nOK\n"
+    },
+    {
+      "file": "verification/zero_dressed_history_pair_test.py",
+      "sha256": "c635bb32b5a016f981a53ae90a5f2d4053212b7a8894653a235fe8c55067f241",
+      "status": "passed",
+      "tests_run": 11,
+      "exit_code": 0,
+      "seconds": 309.233,
+      "output_tail": "test_apparatus_actual_gate_prefixes_and_bidirectional_retarget (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_apparatus_actual_gate_prefixes_and_bidirectional_retarget) ... ok\ntest_each_echo_step_intertwines_dressed_transfers (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_each_echo_step_intertwines_dressed_transfers) ... ok\ntest_echo_checkpoint_transport_all_ticks_and_both_signs (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_echo_checkpoint_transport_all_ticks_and_both_signs) ... ok\ntest_full_q_extension_is_necessary_outside_valid_sector (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_full_q_extension_is_necessary_outside_valid_sector) ... ok\ntest_joint_physical_pair_echo_and_purified_apparatus_transfer (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_joint_physical_pair_echo_and_purified_apparatus_transfer) ... ok\ntest_local_magnitude_is_not_invariant_under_dressed_rotation (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_local_magnitude_is_not_invariant_under_dressed_rotation) ... ok\ntest_naive_old_record_transfer_fails_on_reservoir (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_naive_old_record_transfer_fails_on_reservoir) ... ok\ntest_pair_encoding_isometry_and_zero_charge_actual_records (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_pair_encoding_isometry_and_zero_charge_actual_records) ... ok\ntest_pair_extension_is_permutation_on_full_pair_basis (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_pair_extension_is_permutation_on_full_pair_basis) ... ok\ntest_pair_projector_rejects_invalid_sector (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_pair_projector_rejects_invalid_sector) ... ok\ntest_tick_transport_cocycle_and_unitarity_on_arbitrary_vectors (verification.zero_dressed_history_pair_test.DressedHistoryPairTests.test_tick_transport_cocycle_and_unitarity_on_arbitrary_vectors) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 308.999s\n\nOK\n"
+    }
+  ],
+  "python": "3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0]",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONPATH": ".arena/python-deps:verification:."
+  },
+  "command_template": "python -u -m unittest verification.<module> -v",
+  "hash_check": "Each module SHA-256 matched its original bounded timeout record and current file."
+}

@@ -1,10 +1,10 @@
 {
   "scope": "root and research Markdown; supplied transcripts and verification assets excluded",
   "note": "Risk phrases flag text for review, not falsity. Literal link scan does not validate anchors.",
-  "document_count": 927,
-  "bytes": 12153068,
-  "line_count": 109769,
-  "document_count_with_risk_phrases": 879,
+  "document_count": 928,
+  "bytes": 12158976,
+  "line_count": 109794,
+  "document_count_with_risk_phrases": 880,
   "broken_local_link_count": 0,
   "broken_local_links": [],
   "documents": [
@@ -2305,8 +2305,8 @@
     },
     {
       "path": "CLAUDE_TIME_TIMEOUT_AND_SOURCE_ACCESS_STATUS.md",
-      "sha256": "21a7dfbae74544893574b73362b102c8d88afbcf7a707d4063c7323eb7beed2b",
-      "bytes": 6397,
+      "sha256": "47ab1131faee1cc4d58d6db062484d79af570efd8805615c1c424f07c70e6dcb",
+      "bytes": 6291,
       "lines": 40,
       "title": "Timeouts and source access: explicit status",
       "headings": [
@@ -2322,9 +2322,10 @@
         "verification/zero_quantum_angular_echo_test.py",
         "verification/zero_relational_laplacian_test.py",
         "verification/zero_relational_link_symmetry_test.py",
-        "FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md",
+        "verification/formalization_regression_unlimited_followup_01.json",
         "SOURCE_ACCESS_AND_READING_LIMITS.md",
         "sources/uploads/DeepSeek-Claude time reconciliation critique.txt",
+        "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
         "STRUCTURAL_EXPERIENTIAL_INTELLIGIBILITY_TWO_PAPER_AUDIT.md",
         "SHELAT_2026_ANALYSIS_CODE_AND_MODEL_REPRODUCTION.md"
       ],
@@ -5879,6 +5880,28 @@
       ]
     },
     {
+      "path": "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
+      "sha256": "a3c0ba0ecd8d9e7fc0e97c50babf9d454ce98ff2132b812af6c0b76e0611d2db",
+      "bytes": 4785,
+      "lines": 19,
+      "title": "Fischer quantum-chaos supplement: supplied-file follow-up",
+      "headings": [
+        "Fischer quantum-chaos supplement: supplied-file follow-up",
+        "What was received and checked",
+        "Directly relevant clarifications",
+        "Programme significance and limits"
+      ],
+      "local_links": [
+        "sources/uploads/41567_2025_3144_MOESM1_ESM.pdf",
+        "STRUCTURAL_EXPERIENTIAL_INTELLIGIBILITY_TWO_PAPER_AUDIT.md",
+        "BELL_PREPARATION_AND_CORRELATOR_IDENTIFICATION_GATE.md"
+      ],
+      "risk_phrase_lines": [
+        14,
+        19
+      ]
+    },
+    {
       "path": "FIXED_GAP_SOURCE_CLOCK.md",
       "sha256": "ef5e9de196aa2bd8ee98286d0a63ef38e85a3f500c839a724dd74615003cc7d4",
       "bytes": 17473,
@@ -5956,8 +5979,8 @@
     },
     {
       "path": "FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md",
-      "sha256": "5172ce52253bf097979969e11b102ae18d4a9fab7205327b8b69b4c0646e5519",
-      "bytes": 26532,
+      "sha256": "2c9423d5c5a6d96a478dedda117cea697b46c33601b115183dbce2489c9c39c5",
+      "bytes": 26862,
       "lines": 105,
       "title": "Formalization review: scope, receipts and remaining work",
       "headings": [
@@ -6021,6 +6044,7 @@
         "verification/formalization_regression_timeout_followup_07.json",
         "verification/formalization_regression_timeout_followup_08.json",
         "verification/formalization_regression_timeout_followup_09.json",
+        "verification/formalization_regression_unlimited_followup_01.json",
         "verification/formalization_review_progress.json"
       ],
       "risk_phrase_lines": [
@@ -6483,9 +6507,9 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "sha256": "c9b26db25bee089d65fcecb572e508521ee3915667a5ca26e5aa340ad3fd1caf",
-      "bytes": 249810,
-      "lines": 1888,
+      "sha256": "b6df76438860e3c039c48e9758dcefaf67de7a973a3500ad81d7a1745a26463f",
+      "bytes": 250080,
+      "lines": 1890,
       "title": "Framework source register and coverage",
       "headings": [
         "Framework source register and coverage",
@@ -6680,6 +6704,7 @@
         "FINITE_WINDING_READOUT.md",
         "FIRST_PERSONAL_GIVENNESS_AND_FIELD_INDIVIDUATION_AUDIT.md",
         "FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md",
+        "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
         "FIXED_GAP_SOURCE_CLOCK.md",
         "FLOATINGPRAGMA_FRAMEWORK_GAP_ASSESSMENT.md",
         "FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md",
@@ -7427,6 +7452,7 @@
         "research/wilson_ultraviolet_tails/REPORT.md",
         "research/wilson_wavepacket_composite/REPORT.md",
         "sources/uploads/1207.1395v1.pdf",
+        "sources/uploads/41567_2025_3144_MOESM1_ESM.pdf",
         "sources/uploads/41586_2006_BFnature04701_MOESM1_ESM.pdf",
         "sources/uploads/41586_2006_BFnature04701_MOESM2_ESM.pdf",
         "sources/uploads/41586_2006_BFnature04701_MOESM3_ESM.doc",
@@ -8366,32 +8392,32 @@
         91,
         101,
         185,
-        248,
-        297,
-        331,
-        361,
-        409,
-        413,
-        444,
-        513,
-        614,
-        634,
-        647,
-        650,
+        249,
+        298,
+        332,
+        362,
+        410,
+        414,
+        445,
+        514,
+        615,
+        635,
+        648,
         651,
-        757,
-        761,
-        788,
-        793,
-        806,
-        809,
-        835,
-        887,
-        924,
-        933,
-        936,
-        939,
-        1013
+        652,
+        758,
+        762,
+        789,
+        794,
+        807,
+        810,
+        836,
+        888,
+        925,
+        934,
+        937,
+        940,
+        1015
       ]
     },
     {
@@ -17790,9 +17816,9 @@
     },
     {
       "path": "SOURCE_ACCESS_AND_READING_LIMITS.md",
-      "sha256": "412c37336eb88dcc6e858a7fad40080d69ef1fe9de762262436d135f834cc6e4",
-      "bytes": 10258,
-      "lines": 42,
+      "sha256": "8f1577f145e96acee88793162144ec1c9471ff8955a4996a112aceada1e554a3",
+      "bytes": 10535,
+      "lines": 44,
       "title": "Source access and reading limits",
       "headings": [
         "Source access and reading limits",
@@ -17802,6 +17828,7 @@
         "Workspace integrity incident"
       ],
       "local_links": [
+        "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
         "RETINA_SUPPLEMENTS_DATA_AND_EFT_THESIS_AUDIT.md",
         "DUAL_ASPECT_REALISM_AND_SOURCE_RECOVERY.md",
         "MUSIC_TWO_ASPECT_SPECTRAL_CROSSOVER_GATE.md",
@@ -17822,7 +17849,7 @@
         "verification/source_recovery/s41467-021-27134-6.snapshot-corrupted.bin"
       ],
       "risk_phrase_lines": [
-        26
+        28
       ]
     },
     {
@@ -18299,9 +18326,9 @@
     },
     {
       "path": "STRUCTURAL_EXPERIENTIAL_INTELLIGIBILITY_TWO_PAPER_AUDIT.md",
-      "sha256": "7488f0e2f0dcd65a0e2503c7356f99dbe134c293f19d2ba864c5d0effa0ebfd6",
-      "bytes": 14238,
-      "lines": 64,
+      "sha256": "649a9f0a45ad948197782d50bbdcdd28874facb1224b526c9d16953de73a4ded",
+      "bytes": 14590,
+      "lines": 66,
       "title": "Full structural and experiential intelligibility: two supplied papers",
       "headings": [
         "Full structural and experiential intelligibility: two supplied papers",
@@ -18313,7 +18340,8 @@
       ],
       "local_links": [
         "sources/uploads/WMJ-JPQN-25-146-A-Complete-Universal-Field-Theory-for-Our-Universe-Built-from-Nothing-Using-Only-Organization.pdf",
-        "sources/uploads/Dynamical-simulations-of-many-body-quantum-chaos-on-a-quantum-computer.pdf"
+        "sources/uploads/Dynamical-simulations-of-many-body-quantum-chaos-on-a-quantum-computer.pdf",
+        "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md"
       ],
       "risk_phrase_lines": [
         29,
@@ -18322,7 +18350,7 @@
         42,
         54,
         57,
-        63
+        65
       ]
     },
     {

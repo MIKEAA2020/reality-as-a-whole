@@ -4,8 +4,8 @@
 
 ## Scope
 
-- 884 root Markdown documents including this register; 43 research Markdown documents.
-- 68 original uploaded files, including provenance metadata; 860 verification Python scripts.
+- 885 root Markdown documents including this register; 43 research Markdown documents.
+- 69 original uploaded files, including provenance metadata; 860 verification Python scripts.
 - The [complete machine-readable file manifest](verification/framework_inventory_manifest.json) covers tracked and non-ignored untracked files at generation time, with hashes, except the manifest itself. Runtime environments, ignored caches and untracked temporary external material are outside its scope.
 - [Markdown inventory and broken literal links](verification/project_inventory.json) is a separate mechanical check. Neither inventory is a semantic proof audit.
 
@@ -193,6 +193,7 @@ Alphabetical order is not an endorsement or a precedence rule. Titles may themse
 - [FINITE_WINDING_READOUT.md](FINITE_WINDING_READOUT.md) — Finite winding clock: calibration, erasure and readout bias
 - [FIRST_PERSONAL_GIVENNESS_AND_FIELD_INDIVIDUATION_AUDIT.md](FIRST_PERSONAL_GIVENNESS_AND_FIELD_INDIVIDUATION_AUDIT.md) — First-personal givenness and the individuation of fields
 - [FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md](FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md) — First-person positive evidence: a less demanding test, and its limit
+- [FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md](FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md) — Fischer quantum-chaos supplement: supplied-file follow-up
 - [FIXED_GAP_SOURCE_CLOCK.md](FIXED_GAP_SOURCE_CLOCK.md) — Fixed-gap relational readout with a finite energy reservoir
 - [FLOATINGPRAGMA_FRAMEWORK_GAP_ASSESSMENT.md](FLOATINGPRAGMA_FRAMEWORK_GAP_ASSESSMENT.md) — Can FloatingPragma reduce the framework's remaining gaps?
 - [FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md](FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md) — Formalization review: scope, receipts and remaining work
@@ -950,6 +951,7 @@ These reports and notes have their own domains and dependencies; their titles ar
 The user approved inclusion of the original uploads in this public repository. These records are not automatically endorsed; where a source disagrees with later instructions, the latest explicit correction governs.
 
 - [sources/uploads/1207.1395v1.pdf](sources/uploads/1207.1395v1.pdf)
+- [sources/uploads/41567_2025_3144_MOESM1_ESM.pdf](sources/uploads/41567_2025_3144_MOESM1_ESM.pdf)
 - [sources/uploads/41586_2006_BFnature04701_MOESM1_ESM.pdf](sources/uploads/41586_2006_BFnature04701_MOESM1_ESM.pdf)
 - [sources/uploads/41586_2006_BFnature04701_MOESM2_ESM.pdf](sources/uploads/41586_2006_BFnature04701_MOESM2_ESM.pdf)
 - [sources/uploads/41586_2006_BFnature04701_MOESM3_ESM.doc](sources/uploads/41586_2006_BFnature04701_MOESM3_ESM.doc)
