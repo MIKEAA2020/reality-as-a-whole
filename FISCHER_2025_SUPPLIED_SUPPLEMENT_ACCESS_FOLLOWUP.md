@@ -2,6 +2,8 @@
 
 ## What was received and checked
 
+**Data update:** the user provided a [GitHub release](FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md) whose asset has the same name and size as the authors' Figshare archive. The download endpoint is blocked in this sandbox; the archive bytes and contents have not been inspected or compared.
+
 The user supplied [the supplementary PDF](sources/uploads/41567_2025_3144_MOESM1_ESM.pdf), SHA-256 `c11247c1057445a4d7f63f68bee8298693f94a8eaf65e897708b2c0da6d866c1`, 26 PDF pages (including publisher cover). Its cover names *Dynamical simulations of many-body quantum chaos on a quantum computer*, DOI [10.1038/s41567-025-03144-9](https://doi.org/10.1038/s41567-025-03144-9), matching the [previously supplied main paper](STRUCTURAL_EXPERIENTIAL_INTELLIGIBILITY_TWO_PAPER_AUDIT.md). The earlier failure to fetch this supplement is **resolved for this supplied file**; this does not mean its separate [data/code record](https://doi.org/10.6084/m9.figshare.29069759) was retrieved or replayed.
 
 The PDF's text was extracted from all 26 pages; this follow-up **read selected text and captions**: Supplementary §II A–F and Table S1 (PDF pp. 6–13), §III E–G and Figs. S12–S15 (PDF pp. 17–21), and §IV C–D and Figs. S16–S19 (PDF pp. 22–25). The figures were not visually inspected in this pass, and other sections, equations and all listed references were not fully audited. Results below are the authors' reports, not an independent rerun or proof.

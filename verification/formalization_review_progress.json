@@ -2,7 +2,7 @@
   "scope": "Tracked and non-ignored files with .md, .py, .m, .txt or .pdf suffixes; an overinclusive file-level queue, not an enumeration of distinct theorems. Other files, ignored caches and absent originals are not reviewed by this tracker.",
   "semantics": "not_rechecked_in_this_sweep does not erase prior audits. selected_claims_reviewed means only the listed scope, not a complete file audit. A reviewed-file or evidence hash change marks the receipt stale; tests are not independent proof.",
   "counts": {
-    "not_rechecked_in_this_sweep": 1946,
+    "not_rechecked_in_this_sweep": 1947,
     "selected_claims_reviewed": 48
   },
   "records": [
@@ -469,7 +469,7 @@
     },
     {
       "path": "CLAUDE_TIME_TIMEOUT_AND_SOURCE_ACCESS_STATUS.md",
-      "sha256": "47ab1131faee1cc4d58d6db062484d79af570efd8805615c1c424f07c70e6dcb",
+      "sha256": "7bc369169485894648091fbc14f95af47f084e2f4e1040f137f519bc484b490b",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -1117,7 +1117,13 @@
     },
     {
       "path": "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
-      "sha256": "a3c0ba0ecd8d9e7fc0e97c50babf9d454ce98ff2132b812af6c0b76e0611d2db",
+      "sha256": "8583f18bf96a24f2c362bd9cea7a13c468fde941c68e8f620aaf8fd4f175e9b1",
+      "status": "not_rechecked_in_this_sweep",
+      "receipt": null
+    },
+    {
+      "path": "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
+      "sha256": "af470bc59135fdbc679cb4510d77e137b2dcb5792cecffe690b6d9a03c848709",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -1183,7 +1189,7 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "sha256": "c9b26db25bee089d65fcecb572e508521ee3915667a5ca26e5aa340ad3fd1caf",
+      "sha256": "b6df76438860e3c039c48e9758dcefaf67de7a973a3500ad81d7a1745a26463f",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -3055,7 +3061,7 @@
     },
     {
       "path": "SOURCE_ACCESS_AND_READING_LIMITS.md",
-      "sha256": "8f1577f145e96acee88793162144ec1c9471ff8955a4996a112aceada1e554a3",
+      "sha256": "3e95f5091c150dbb706b70a02e4036d4a4dabfd71fe528780901c397c69b8b40",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },

@@ -1,5 +1,7 @@
 # Source access and reading limits
 
+> **Fischer data update:** GitHub release and Figshare dataset metadata now identify matching archive names and sizes, but the release asset download failed at the redirected host, and byte identity/data analysis are unverified. [Specific access status and links](FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md).
+
 > **Fischer supplement update:** The user supplied the previously inaccessible supplement; selected sections and captions have been read, but its separate data/code record has not been replayed. See the [access follow-up](FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md).
 
 > **Latest retinal/EFT recovery:** The three supplementary plots of [Schneidman et al.](https://doi.org/10.1038/nature04701) are now visually inspected, and the full supplied spike file has been parsed and used in a limited independent held-out analysis. The supplied [*Effective Field Theories: A Philosophical Appraisal*](https://ir.lib.uwo.ca/etd/8493) is a different 283-page thesis; only specified sections were read. Fraser’s [published chapter](https://doi.org/10.1093/oso/9780198814979.003.0014) remains without a complete version comparison; the original 2006 analysis code has not been found or run. See [the recovery and data audit](RETINA_SUPPLEMENTS_DATA_AND_EFT_THESIS_AUDIT.md).

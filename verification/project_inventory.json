@@ -1,10 +1,10 @@
 {
   "scope": "root and research Markdown; supplied transcripts and verification assets excluded",
   "note": "Risk phrases flag text for review, not falsity. Literal link scan does not validate anchors.",
-  "document_count": 928,
-  "bytes": 12158976,
-  "line_count": 109794,
-  "document_count_with_risk_phrases": 880,
+  "document_count": 929,
+  "bytes": 12163489,
+  "line_count": 109818,
+  "document_count_with_risk_phrases": 881,
   "broken_local_link_count": 0,
   "broken_local_links": [],
   "documents": [
@@ -2305,8 +2305,8 @@
     },
     {
       "path": "CLAUDE_TIME_TIMEOUT_AND_SOURCE_ACCESS_STATUS.md",
-      "sha256": "47ab1131faee1cc4d58d6db062484d79af570efd8805615c1c424f07c70e6dcb",
-      "bytes": 6291,
+      "sha256": "7bc369169485894648091fbc14f95af47f084e2f4e1040f137f519bc484b490b",
+      "bytes": 6412,
       "lines": 40,
       "title": "Timeouts and source access: explicit status",
       "headings": [
@@ -2327,6 +2327,7 @@
         "sources/uploads/DeepSeek-Claude time reconciliation critique.txt",
         "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
         "STRUCTURAL_EXPERIENTIAL_INTELLIGIBILITY_TWO_PAPER_AUDIT.md",
+        "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "SHELAT_2026_ANALYSIS_CODE_AND_MODEL_REPRODUCTION.md"
       ],
       "risk_phrase_lines": [
@@ -5881,9 +5882,9 @@
     },
     {
       "path": "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
-      "sha256": "a3c0ba0ecd8d9e7fc0e97c50babf9d454ce98ff2132b812af6c0b76e0611d2db",
-      "bytes": 4785,
-      "lines": 19,
+      "sha256": "8583f18bf96a24f2c362bd9cea7a13c468fde941c68e8f620aaf8fd4f175e9b1",
+      "bytes": 5077,
+      "lines": 21,
       "title": "Fischer quantum-chaos supplement: supplied-file follow-up",
       "headings": [
         "Fischer quantum-chaos supplement: supplied-file follow-up",
@@ -5892,12 +5893,33 @@
         "Programme significance and limits"
       ],
       "local_links": [
+        "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "sources/uploads/41567_2025_3144_MOESM1_ESM.pdf",
         "STRUCTURAL_EXPERIENTIAL_INTELLIGIBILITY_TWO_PAPER_AUDIT.md",
         "BELL_PREPARATION_AND_CORRELATOR_IDENTIFICATION_GATE.md"
       ],
       "risk_phrase_lines": [
-        14,
+        16,
+        21
+      ]
+    },
+    {
+      "path": "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
+      "sha256": "af470bc59135fdbc679cb4510d77e137b2dcb5792cecffe690b6d9a03c848709",
+      "bytes": 3642,
+      "lines": 19,
+      "title": "Fischer data and code: supplied GitHub release",
+      "headings": [
+        "Fischer data and code: supplied GitHub release",
+        "What the release identifies",
+        "What failed and what has not been done",
+        "Practical route forward"
+      ],
+      "local_links": [
+        "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md"
+      ],
+      "risk_phrase_lines": [
+        7,
         19
       ]
     },
@@ -6507,9 +6529,9 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "sha256": "b6df76438860e3c039c48e9758dcefaf67de7a973a3500ad81d7a1745a26463f",
-      "bytes": 250080,
-      "lines": 1890,
+      "sha256": "63b7ade94df9d558e8805c768506d0bfb7da2f9d8a028ac6d5a734278aafee73",
+      "bytes": 250226,
+      "lines": 1891,
       "title": "Framework source register and coverage",
       "headings": [
         "Framework source register and coverage",
@@ -6705,6 +6727,7 @@
         "FIRST_PERSONAL_GIVENNESS_AND_FIELD_INDIVIDUATION_AUDIT.md",
         "FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md",
         "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
+        "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "FIXED_GAP_SOURCE_CLOCK.md",
         "FLOATINGPRAGMA_FRAMEWORK_GAP_ASSESSMENT.md",
         "FORMALIZATION_RIGOR_REVIEW_WORKBOARD.md",
@@ -8392,32 +8415,32 @@
         91,
         101,
         185,
-        249,
-        298,
-        332,
-        362,
-        410,
-        414,
-        445,
-        514,
-        615,
-        635,
-        648,
-        651,
+        250,
+        299,
+        333,
+        363,
+        411,
+        415,
+        446,
+        515,
+        616,
+        636,
+        649,
         652,
-        758,
-        762,
-        789,
-        794,
-        807,
-        810,
-        836,
-        888,
-        925,
-        934,
-        937,
-        940,
-        1015
+        653,
+        759,
+        763,
+        790,
+        795,
+        808,
+        811,
+        837,
+        889,
+        926,
+        935,
+        938,
+        941,
+        1016
       ]
     },
     {
@@ -17816,9 +17839,9 @@
     },
     {
       "path": "SOURCE_ACCESS_AND_READING_LIMITS.md",
-      "sha256": "8f1577f145e96acee88793162144ec1c9471ff8955a4996a112aceada1e554a3",
-      "bytes": 10535,
-      "lines": 44,
+      "sha256": "3e95f5091c150dbb706b70a02e4036d4a4dabfd71fe528780901c397c69b8b40",
+      "bytes": 10847,
+      "lines": 46,
       "title": "Source access and reading limits",
       "headings": [
         "Source access and reading limits",
@@ -17828,6 +17851,7 @@
         "Workspace integrity incident"
       ],
       "local_links": [
+        "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
         "RETINA_SUPPLEMENTS_DATA_AND_EFT_THESIS_AUDIT.md",
         "DUAL_ASPECT_REALISM_AND_SOURCE_RECOVERY.md",
@@ -17849,7 +17873,7 @@
         "verification/source_recovery/s41467-021-27134-6.snapshot-corrupted.bin"
       ],
       "risk_phrase_lines": [
-        28
+        30
       ]
     },
     {
