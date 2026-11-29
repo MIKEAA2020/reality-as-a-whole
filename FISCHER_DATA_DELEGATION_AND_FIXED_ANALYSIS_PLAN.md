@@ -38,3 +38,5 @@ Where raw sample organization permits, quantify uncertainty preserving the 256 r
 4. A short conclusion distinguishing: paper's claim; what the provided data actually reproduce; independent checks; calibration dependence; and remaining uncertainty. Make no experiential-subject, universal-time, or gravity claim from circuit statistics alone.
 
 Best transfer back: attach or put in the connected Dropbox the report, member listing, relevant README, short script, and small data extract (prefer individually readable files under 25 MB). The current sandbox cannot reach GitHub release-asset redirect hosts; posting another release ZIP will not solve that access restriction. Do not delete or overwrite the source data.
+
+**Dropbox access update:** the shared 1.45 GB ZIP is visible as metadata, but exceeds the connector's 100 MiB download-file limit. Return extracted individual files or a small readable analysis package, not only a link to the ZIP. See [access status](FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md).
