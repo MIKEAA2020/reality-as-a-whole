@@ -42,3 +42,5 @@ Best transfer back: attach or put in the connected Dropbox the report, member li
 **Dropbox access update:** the shared 1.45 GB ZIP is visible as metadata, but exceeds the connector's 100 MiB download-file limit. Return extracted individual files or a small readable analysis package, not only a link to the ZIP. See [access status](FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md).
 
 **Shared-folder continuation:** the user-supplied README documents `h_stored=2h_paper`; partial precomputed simulation comparisons and exact remaining data needs are recorded in [the TN benchmark audit](FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md). The raw hardware and mitigation analysis has not yet been performed.
+
+**Raw-file update:** the user shared `kicked_ising_h0.1_71q.pkl`, but at 743,766,875 bytes it exceeds the connector's 100 MiB transfer limit. Split byte-for-byte into 80 MiB parts and supply whole-file and per-part SHA-256s, or produce a small validated non-executable export in an appropriately isolated environment. The original file was not accessed or analyzed in this session.

@@ -1123,7 +1123,7 @@
     },
     {
       "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
-      "sha256": "ecb4a5f705074add2ed79d030119a991d2c5603b621130db7e450621aa80c3cf",
+      "sha256": "9913f26551bf68fe0506f37021d7d14a5fdc1cad182e261012fa787bb2d3e1ce",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -1135,7 +1135,7 @@
     },
     {
       "path": "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
-      "sha256": "dba06567923efadd0f3edcf890b0f19f7b7889a1177330ea3f346a73fe4b7cc0",
+      "sha256": "d328a50b0f73fedf5572621a0afe3daf825be5bdd53fde5de7885c190102663d",
       "status": "selected_claims_reviewed",
       "receipt": {
         "scope": "Selected: supplied TN table rows, notebook field convention and analytic-reference arithmetic; not provenance authentication, raw experiment or TN simulation replay.",
@@ -1147,7 +1147,7 @@
           "sources/external/fischer_2026_share/91q_h600_s1500.csv",
           "sources/external/fischer_2026_share/README_raw_data.ipynb"
         ],
-        "reviewed_sha256": "dba06567923efadd0f3edcf890b0f19f7b7889a1177330ea3f346a73fe4b7cc0",
+        "reviewed_sha256": "d328a50b0f73fedf5572621a0afe3daf825be5bdd53fde5de7885c190102663d",
         "evidence_sha256": {
           "verification/fischer_shared_tn_benchmark_test.py": "411159e85cec19432cc463864470fc13054a288b93671ab401197309296b91fe",
           "verification/fischer_shared_tn_benchmark.py": "181bde860a9958eb4449a27e34542f62c9553429191577362f8b18bba9c8a438",
