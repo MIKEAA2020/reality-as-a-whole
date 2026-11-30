@@ -1,5 +1,7 @@
 # Fischer 71q: non-executing raw-shot export
 
+**Continuation:** the IC section has subsequently been checked against every exported raw dictionary, and candidate local-X/readout-only estimates have been calculated; see [the estimator audit](FISCHER_71Q_RAW_ESTIMATOR_AND_TEM_AUDIT.md). The statements below describe the original export stage.
+
 ## Result
 
 The user-supplied ZIP was retrieved again. I extracted its sole member and made a **non-executing** export from the pickle's serialized data opcodes: no `pickle.load`, no source-provided code or imports, and no pickle-defined global/function/class was executed. Unlike general unpickling, this is a narrowly written, hash-pinned reader for the specific observed format. The user confirmed that the compressed file came directly from the original; an independently supplied original-file SHA-256 is **not necessary to use it**. The computed hashes identify the bytes we processed and support repeatability; they do not authenticate the original authors.

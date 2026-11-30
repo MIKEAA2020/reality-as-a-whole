@@ -1,5 +1,7 @@
 # Fischer shared tensor-network data: first bounded check
 
+**Continuation:** raw shots and the 71q noise model have since been supplied; non-executing export, IC cross-check and candidate unmitigated/readout estimates are described in [the raw-estimator audit](FISCHER_71Q_RAW_ESTIMATOR_AND_TEM_AUDIT.md). The historical status below must not be read as the current missing-file list.
+
 ## What the shared folder supplied
 
 The user shared an extracted folder. We successfully listed it and retrieved the notebook `README_raw_data.ipynb`, the tensor-network package README, selected Julia source files, and the three small precomputed TN tables `51q_h600_s1500.csv`, `71q_h600_s1500.csv`, and `91q_h600_s1500.csv`. The user's supplied copies and inspected source snippets are retained under [sources/external/fischer_2026_share](sources/external/fischer_2026_share/). The folder root listed **no raw-shot directory**, processed experimental measurement table, or separate mitigation output. Folder visibility is scoped to what was shared, not proof that those files do not exist elsewhere.

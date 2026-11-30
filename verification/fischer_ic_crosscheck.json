@@ -1,0 +1,112 @@
+{
+  "input_sha256": "e602c8e7df54d9d84c81897476e7a9bebcca9389101bedcb4d719657c57fdd93",
+  "method": "non-executing serialized IC tuple to raw count comparison",
+  "mapping": "IC axis z/x/y -> 0/2/4 plus corrected bit; corrected bit = reversed raw bit XOR lowercase(basis)",
+  "scope": "checks supplied raw-to-IC encoding and pairing, not independent hardware or author-code validation",
+  "rows": [
+    {
+      "row": 0,
+      "label": "depth_0",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "3cfd68427771aaaf23a58b081f1391b6e9a342f167271826f9a2b4bdea13ba6c"
+    },
+    {
+      "row": 1,
+      "label": "depth_7",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "2f8de95e077b17b231464bd968ca232418269fcaaeb0031f924e39bf56e7d57e"
+    },
+    {
+      "row": 2,
+      "label": "depth_14",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "8727870c158c91edceff40747fadfe54243d83c259d3fbed2c14e3f74ec8adde"
+    },
+    {
+      "row": 3,
+      "label": "depth_21",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "fe73aee86250e76ac05c2ebbc8d3a8d1613caeb9a4fe1f2c8f32013375110b40"
+    },
+    {
+      "row": 4,
+      "label": "depth_28",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "6087a4af93a414c1d2c05a50f1c6802553a1648ded16ba729994cb0dd6afb83b"
+    },
+    {
+      "row": 5,
+      "label": "depth_35",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "b2339391f4b6fef62d0130b4c562fac4f99cb3f2f104302c38c36b37e673b099"
+    },
+    {
+      "row": 6,
+      "label": "pi/4+-0.15",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "e69acb54a8ee5c07ac363099d3e10518fcd115be296a26133f4fefac41320739"
+    },
+    {
+      "row": 7,
+      "label": "pi/4+-0.1",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "19dc4b5676d6604e50e3d1735b7e8504559d66b97fcc3f2b98eafdc838432930"
+    },
+    {
+      "row": 8,
+      "label": "pi/4+-0.05",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "ec6112ed7a546145565a5a9a6f2323cae37a0375a2e19b1daf321ed93d049e4b"
+    },
+    {
+      "row": 9,
+      "label": "pi/4+0.05",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "f25ef3ee2df9de06d71693ab882b95f64d81c8c67f08cb66ce288076fcdea9ea"
+    },
+    {
+      "row": 10,
+      "label": "pi/4+0.1",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "5366aae1ca386b3dd0f594188b9d54e076ddda2ffdcbb8d26774e24491499def"
+    },
+    {
+      "row": 11,
+      "label": "pi/4+0.15",
+      "circuits": 256,
+      "distinct_outcomes": 262144,
+      "shots": 262144,
+      "export_sha256": "4d3726dca583b7f0d8ed5fc9fc154abfea16b8643415d5fa4ceb48a13ddfcc71"
+    },
+    {
+      "row": 12,
+      "label": "trex",
+      "circuits": 256,
+      "distinct_outcomes": 187806,
+      "shots": 262144,
+      "export_sha256": "894d57decea73a13dbdb0bc8f2d6bfa93d04620e57bc7fc5c61ed2c0fee3c720"
+    }
+  ]
+}

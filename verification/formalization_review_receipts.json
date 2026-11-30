@@ -644,7 +644,7 @@
     }
   },
   "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md": {
-    "reviewed_sha256": "d328a50b0f73fedf5572621a0afe3daf825be5bdd53fde5de7885c190102663d",
+    "reviewed_sha256": "26ace5e1de3a73cb38920a1dcd41a886562248e2aa4d65da2f51bbd8ee3f47ff",
     "scope": "Selected: supplied TN table rows, notebook field convention and analytic-reference arithmetic; not provenance authentication, raw experiment or TN simulation replay.",
     "evidence": [
       "verification/fischer_shared_tn_benchmark_test.py",
@@ -661,6 +661,32 @@
       "sources/external/fischer_2026_share/71q_h600_s1500.csv": "cb0d4b749bb65d5d684bf7552201f66a7b92c546b2a85648958a8826cd9f91a6",
       "sources/external/fischer_2026_share/91q_h600_s1500.csv": "1e25c4855190c2260f68aaf5605f1b50d5cf5161fb01195b838bcc5627807474",
       "sources/external/fischer_2026_share/README_raw_data.ipynb": "de5ae2eba294151ed0de9d3fd0f1f3224381935551b791f4d6371292e5534d23"
+    }
+  },
+  "FISCHER_71Q_RAW_ESTIMATOR_AND_TEM_AUDIT.md": {
+    "reviewed_sha256": "14f10fc55d6109d73de9c2c27acfcfb2f60526386db880250a6d53345a7a249d",
+    "scope": "Selected: non-executing IC/raw consistency, candidate local-X/TREX reconstruction, source equations and error-identity algebra; not author estimator replay, independent deserializer, TEM or full experimental validation.",
+    "evidence": [
+      "verification/fischer_71q_candidate_estimates_test.py",
+      "verification/fischer_71q_candidate_estimates.py",
+      "verification/fischer_71q_candidate_estimates.json",
+      "verification/fischer_71q_candidate_estimates.csv",
+      "verification/fischer_ic_crosscheck.py",
+      "verification/fischer_ic_crosscheck.json",
+      "verification/fischer_raw_export_manifest.json",
+      "sources/uploads/41567_2025_3144_MOESM1_ESM.pdf",
+      "sources/external/fischer_2026_share/71q_h600_s1500.csv"
+    ],
+    "evidence_sha256": {
+      "verification/fischer_71q_candidate_estimates_test.py": "b1a7792f93ecb5b951a593281a4cecc0cd097e728f0e67caa4ba5cf8e2bfce3d",
+      "verification/fischer_71q_candidate_estimates.py": "db6952c9bfbde3d1ddc2f1f4e623439221e9051ae006a1a102656c77526b5550",
+      "verification/fischer_71q_candidate_estimates.json": "0300487851dc9e5bb9fee1dbea6cea296ebee3326601bfbe3b7085a2a004da1b",
+      "verification/fischer_71q_candidate_estimates.csv": "263292026cf88b83d391e3c058a36b2fabba88f68470496e67be039c3ab77386",
+      "verification/fischer_ic_crosscheck.py": "f52d677734a27cf081afaed0e442a44711d8ba2387e54f796967cddd3f95ad82",
+      "verification/fischer_ic_crosscheck.json": "786feb6c4443554ac7639a6915ebf798b44ae02a199fdef88ed9ac6de83ea3a9",
+      "verification/fischer_raw_export_manifest.json": "98532d499e57f8da1c38d714f4fe56b2269a1871c1c670d4ea296f2d25d540f2",
+      "sources/uploads/41567_2025_3144_MOESM1_ESM.pdf": "c11247c1057445a4d7f63f68bee8298693f94a8eaf65e897708b2c0da6d866c1",
+      "sources/external/fischer_2026_share/71q_h600_s1500.csv": "cb0d4b749bb65d5d684bf7552201f66a7b92c546b2a85648958a8826cd9f91a6"
     }
   }
 }

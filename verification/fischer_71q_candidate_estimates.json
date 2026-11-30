@@ -1,0 +1,159 @@
+{
+  "input_sha256": "e602c8e7df54d9d84c81897476e7a9bebcca9389101bedcb4d719657c57fdd93",
+  "reps": 5000,
+  "seed": 2026,
+  "scope": "candidate local X and single-qubit readout-only correction; no TEM; unknown author-code treatment and temporal/calibration covariance",
+  "bootstrap": "circuit clusters within each experiment and calibration; shared calibration resampling across target qubits; assumes experiment and calibration clusters independent",
+  "rows": [
+    {
+      "steps": 0,
+      "signal_qubit_index": 0,
+      "x_basis_circuits": 207,
+      "U_raw": 0.9532260894775391,
+      "U_raw_iid_shot_se": 0.001163360599906792,
+      "U_raw_cluster_se": 0.02906369794418003,
+      "U_raw_S37_se": 0.02901604149025407,
+      "U_raw_cluster_bootstrap_95": [
+        0.8955013751983643,
+        1.0078439712524414
+      ],
+      "conditional_x_mean": 0.9430951841787439,
+      "trex_calibration_mean": 0.960601806640625,
+      "U_trex_candidate": 0.9923217746290942,
+      "U_trex_cluster_bootstrap_se": 0.029619870857773026,
+      "U_trex_cluster_bootstrap_95": [
+        0.9316738037075908,
+        1.0490554329484358
+      ],
+      "noisy_tn_reference": 0.9842168774058672,
+      "U_raw_relative_to_noisy": -0.03148776315440916,
+      "U_trex_relative_to_noisy": 0.008234869172930048,
+      "exact_reference": 1.0
+    },
+    {
+      "steps": 7,
+      "signal_qubit_index": 7,
+      "x_basis_circuits": 191,
+      "U_raw": 0.4330730438232422,
+      "U_raw_iid_shot_se": 0.0019317376104166343,
+      "U_raw_cluster_se": 0.01669707732036092,
+      "U_raw_S37_se": 0.016767938864818643,
+      "U_raw_cluster_bootstrap_95": [
+        0.40029430389404297,
+        0.4650881290435791
+      ],
+      "conditional_x_mean": 0.46436313808900526,
+      "trex_calibration_mean": 0.9606781005859375,
+      "U_trex_candidate": 0.45079932972251785,
+      "U_trex_cluster_bootstrap_se": 0.017273216959292462,
+      "U_trex_cluster_bootstrap_95": [
+        0.4167660063162751,
+        0.48409554840318714
+      ],
+      "noisy_tn_reference": 0.5118619681200371,
+      "U_raw_relative_to_noisy": -0.15392611524972316,
+      "U_trex_relative_to_noisy": -0.11929512681278061,
+      "exact_reference": 0.9655489402638399
+    },
+    {
+      "steps": 14,
+      "signal_qubit_index": 14,
+      "x_basis_circuits": 211,
+      "U_raw": 0.2783489227294922,
+      "U_raw_iid_shot_se": 0.0021487603398155446,
+      "U_raw_cluster_se": 0.012367218366175615,
+      "U_raw_S37_se": 0.012522740423686183,
+      "U_raw_cluster_bootstrap_95": [
+        0.2542762756347656,
+        0.30287122726440424
+      ],
+      "conditional_x_mean": 0.27016994964454977,
+      "trex_calibration_mean": 0.8239593505859375,
+      "U_trex_candidate": 0.33781875590288707,
+      "U_trex_cluster_bootstrap_se": 0.015460157858712216,
+      "U_trex_cluster_bootstrap_95": [
+        0.30776715037186153,
+        0.36806147534707456
+      ],
+      "noisy_tn_reference": 0.34477824239266697,
+      "U_raw_relative_to_noisy": -0.1926725979057536,
+      "U_trex_relative_to_noisy": -0.02018539929168082,
+      "exact_reference": 0.9322847560446241
+    },
+    {
+      "steps": 21,
+      "signal_qubit_index": 21,
+      "x_basis_circuits": 201,
+      "U_raw": 0.2261829376220703,
+      "U_raw_iid_shot_se": 0.0021177206858545086,
+      "U_raw_cluster_se": 0.008252881521270024,
+      "U_raw_S37_se": 0.008500734409832688,
+      "U_raw_cluster_bootstrap_95": [
+        0.20930194854736328,
+        0.24143290519714353
+      ],
+      "conditional_x_mean": 0.230459032960199,
+      "trex_calibration_mean": 0.9797897338867188,
+      "U_trex_candidate": 0.23084844615061165,
+      "U_trex_cluster_bootstrap_se": 0.008324997087928391,
+      "U_trex_cluster_bootstrap_95": [
+        0.2135919660174732,
+        0.246439381893678
+      ],
+      "noisy_tn_reference": 0.26494595679551636,
+      "U_raw_relative_to_noisy": -0.1463053810757456,
+      "U_trex_relative_to_noisy": -0.12869609733739382,
+      "exact_reference": 0.9001665582230193
+    },
+    {
+      "steps": 28,
+      "signal_qubit_index": 28,
+      "x_basis_circuits": 210,
+      "U_raw": 0.1592731475830078,
+      "U_raw_iid_shot_se": 0.00218921733100861,
+      "U_raw_cluster_se": 0.005633232373053457,
+      "U_raw_S37_se": 0.006030850085703639,
+      "U_raw_cluster_bootstrap_95": [
+        0.14795231819152832,
+        0.17019271850585938
+      ],
+      "conditional_x_mean": 0.15532924107142856,
+      "trex_calibration_mean": 0.9541778564453125,
+      "U_trex_candidate": 0.1669218652551453,
+      "U_trex_cluster_bootstrap_se": 0.005857617277484739,
+      "U_trex_cluster_bootstrap_95": [
+        0.15506959661319245,
+        0.17835938147420097
+      ],
+      "noisy_tn_reference": 0.19415177091628583,
+      "U_raw_relative_to_noisy": -0.17964617664145308,
+      "U_trex_relative_to_noisy": -0.14025061699221633,
+      "exact_reference": 0.8691548663531844
+    },
+    {
+      "steps": 35,
+      "signal_qubit_index": 35,
+      "x_basis_circuits": 197,
+      "U_raw": 0.09763717651367188,
+      "U_raw_iid_shot_se": 0.002133166215131219,
+      "U_raw_cluster_se": 0.005454414880512783,
+      "U_raw_S37_se": 0.005844303763042021,
+      "U_raw_cluster_bootstrap_95": [
+        0.08706045150756836,
+        0.1084902286529541
+      ],
+      "conditional_x_mean": 0.10150301395939086,
+      "trex_calibration_mean": 0.8001937866210938,
+      "U_trex_candidate": 0.12201691408521877,
+      "U_trex_cluster_bootstrap_se": 0.006914462389755988,
+      "U_trex_cluster_bootstrap_95": [
+        0.10886327832717226,
+        0.13570154579829016
+      ],
+      "noisy_tn_reference": 0.14644213286136906,
+      "U_raw_relative_to_noisy": -0.3332712751042686,
+      "U_trex_relative_to_noisy": -0.16679092484450958,
+      "exact_reference": 0.8392115601324764
+    }
+  ]
+}

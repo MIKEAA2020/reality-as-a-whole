@@ -48,3 +48,5 @@ Best transfer back: attach or put in the connected Dropbox the report, member li
 **Compressed transfer continuation:** the new user-supplied ZIP was retrieved, CRC checked and hashed; the member was statically inspected only in part, not unpickled. See [raw access and safety report](FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md). The raw-shot reanalysis and plot remain open.
 
 **Shot-export continuation:** the supplied ZIP member was used directly; an independent original SHA is optional, not a prerequisite. A specialized non-executing static parser exported and structurally checked 13 rows including TREX; the 71-qubit noise generators were also supplied. See [export report](FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md). The U/M estimator, uncertainty and Fig. S15 reproduction remain open.
+
+**Raw-estimator continuation:** candidate raw and readout-only U values and their statistical limitations are now documented in [the raw-estimator audit](FISCHER_71Q_RAW_ESTIMATOR_AND_TEM_AUDIT.md). The author TEM implementation or processed TEM values are still needed to complete the signed U/M diagnostic.

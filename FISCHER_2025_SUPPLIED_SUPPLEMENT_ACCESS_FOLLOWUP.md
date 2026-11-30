@@ -1,5 +1,7 @@
 # Fischer quantum-chaos supplement: supplied-file follow-up
 
+**Continuation:** 71q raw data and a noise model were subsequently supplied. See the [raw-estimator audit](FISCHER_71Q_RAW_ESTIMATOR_AND_TEM_AUDIT.md); TEM and Fig. S15 reproduction remain open.
+
 ## What was received and checked
 
 **Extracted data update:** [selected shared TN outputs and code](FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md) have now been checked against the analytic reference; raw shots and mitigation outputs remain absent from the shared folder.
