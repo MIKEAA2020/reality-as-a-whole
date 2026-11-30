@@ -2,7 +2,7 @@
   "scope": "Tracked and non-ignored files with .md, .py, .m, .txt or .pdf suffixes; an overinclusive file-level queue, not an enumeration of distinct theorems. Other files, ignored caches and absent originals are not reviewed by this tracker.",
   "semantics": "not_rechecked_in_this_sweep does not erase prior audits. selected_claims_reviewed means only the listed scope, not a complete file audit. A reviewed-file or evidence hash change marks the receipt stale; tests are not independent proof.",
   "counts": {
-    "not_rechecked_in_this_sweep": 1952,
+    "not_rechecked_in_this_sweep": 1956,
     "selected_claims_reviewed": 49
   },
   "records": [
@@ -1123,13 +1123,19 @@
     },
     {
       "path": "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
-      "sha256": "1a7b263f3fcdf91d80528cae28327bf0d839af183e7b846b8779cd8d2a39f3af",
+      "sha256": "ff985b41d85e36cea17d935f3b6d5d66d6030ef06662f9b93a64b28a54132412",
+      "status": "not_rechecked_in_this_sweep",
+      "receipt": null
+    },
+    {
+      "path": "FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md",
+      "sha256": "648cfbae5f85605406bd2d8233c0f79c6bf6c646a1d0aad7f873a895e00965e0",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
     {
       "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
-      "sha256": "dc59049d56717873cba9b399a52020bf4adc90a9c056a446a7afb09bfb8c9f83",
+      "sha256": "106b5dba1b5603173fdd85c8e35309db465fb3625bddc724c975b3ebde350885",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -1226,7 +1232,7 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "sha256": "cc3825305c7625597b107be47b00933a4460a319be3154b022eb6e6738789a51",
+      "sha256": "e74bcfdcd92561c8976e26741cb0312effd1a5c9ba398bf553e29644ba18eb51",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },
@@ -8257,6 +8263,24 @@
     {
       "path": "verification/finite_winding_noise.py",
       "sha256": "675a567c48697d7ff2dabf4d6afcce0babfeb67fd8c6db4509cd173e5ea4bf92",
+      "status": "not_rechecked_in_this_sweep",
+      "receipt": null
+    },
+    {
+      "path": "verification/fischer_raw_export_validate.py",
+      "sha256": "3913f0e60e60061c067c08be5054c873f59bc0d4af21fdb853b9a58d1571bfca",
+      "status": "not_rechecked_in_this_sweep",
+      "receipt": null
+    },
+    {
+      "path": "verification/fischer_raw_static_export.py",
+      "sha256": "c9013749625166417f05d10dccd07bc0bb4b1c252a57807ddd0649bfc21d3634",
+      "status": "not_rechecked_in_this_sweep",
+      "receipt": null
+    },
+    {
+      "path": "verification/fischer_raw_static_export_test.py",
+      "sha256": "45784705f9ea0839fe52b53a48df63cc849dd6469e41b722c72a32d6a988ee49",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },

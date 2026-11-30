@@ -1,5 +1,7 @@
 # Fischer 71-qubit raw-file access: compressed transfer and static prefix
 
+**Superseded continuation:** the full static scan and non-executing shot export have now been completed; the separately supplied standalone hash is not required to proceed. See [export report](FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md). The account below records the earlier state.
+
 ## Result and integrity limits
 
 The user supplied a Dropbox ZIP named `kicked_ising_h0.1_71q.pkl.zip`. The Dropbox connector reported 98,568,430 bytes and delivered the ZIP (below its 104,857,600-byte per-file limit). The downloaded ZIP's SHA-256 is `0d004dcfb98cb3ad8b359cee3386a51536d69ef3dd1f0865125e5e6bcae86b18`. Its sole listed member is `kicked_ising_h0.1_71q.pkl`, compressed size 98,568,246 bytes, uncompressed size 743,766,875 bytes, method DEFLATE, CRC-32 `f6557524`. Its member name is a simple relative filename; no paths from the archive were blindly extracted. We streamed that specific member to a fixed disposable path; Python's ZIP reader checked its CRC while reading to EOF. The resulting member's SHA-256 is `e602c8e7df54d9d84c81897476e7a9bebcca9389101bedcb4d719657c57fdd93`.

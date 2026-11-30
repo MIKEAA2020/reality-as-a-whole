@@ -4,8 +4,8 @@
 
 ## Scope
 
-- 889 root Markdown documents including this register; 43 research Markdown documents.
-- 69 original uploaded files, including provenance metadata; 862 verification Python scripts.
+- 890 root Markdown documents including this register; 43 research Markdown documents.
+- 69 original uploaded files, including provenance metadata; 865 verification Python scripts.
 - The [complete machine-readable file manifest](verification/framework_inventory_manifest.json) covers tracked and non-ignored untracked files at generation time, with hashes, except the manifest itself. Runtime environments, ignored caches and untracked temporary external material are outside its scope.
 - [Markdown inventory and broken literal links](verification/project_inventory.json) is a separate mechanical check. Neither inventory is a semantic proof audit.
 
@@ -195,6 +195,7 @@ Alphabetical order is not an endorsement or a precedence rule. Titles may themse
 - [FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md](FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md) — First-person positive evidence: a less demanding test, and its limit
 - [FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md](FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md) — Fischer quantum-chaos supplement: supplied-file follow-up
 - [FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md](FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md) — Fischer 71-qubit raw-file access: compressed transfer and static prefix
+- [FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md](FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md) — Fischer 71q: non-executing raw-shot export
 - [FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md](FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md) — Delegation: Fischer quantum-chaos data and code
 - [FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md](FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md) — Fischer data and code: supplied GitHub release
 - [FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md](FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md) — Fischer shared tensor-network data: first bounded check
@@ -1183,6 +1184,9 @@ Passing a script checks its encoded model or assertions only; historical closure
 - [verification/finite_tetrahedral_zero_reference_test.py](verification/finite_tetrahedral_zero_reference_test.py)
 - [verification/finite_turning_counter.py](verification/finite_turning_counter.py)
 - [verification/finite_winding_noise.py](verification/finite_winding_noise.py)
+- [verification/fischer_raw_export_validate.py](verification/fischer_raw_export_validate.py)
+- [verification/fischer_raw_static_export.py](verification/fischer_raw_static_export.py)
+- [verification/fischer_raw_static_export_test.py](verification/fischer_raw_static_export_test.py)
 - [verification/fischer_shared_tn_benchmark.py](verification/fischer_shared_tn_benchmark.py)
 - [verification/fischer_shared_tn_benchmark_test.py](verification/fischer_shared_tn_benchmark_test.py)
 - [verification/fixed_gap_source_clock.py](verification/fixed_gap_source_clock.py)

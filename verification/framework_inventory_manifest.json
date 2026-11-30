@@ -1,7 +1,7 @@
 {
   "scope": "Tracked plus non-ignored untracked files present at generation, excluding this manifest itself; no claim of semantic audit.",
-  "base_head": "c5213dd705b3275b40829d7323c0acededb701ee",
-  "file_count": 2580,
+  "base_head": "75efa2370f48c4a604d335e4068c0889bc5f6748",
+  "file_count": 2590,
   "files": [
     {
       "path": ".gitattributes",
@@ -10,8 +10,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 552,
-      "sha256": "8ca7107e237cac36d20d970f0449651bce18ebfa06625db555bc00f8569e521e"
+      "bytes": 637,
+      "sha256": "cc1814b5f5345177a8368c7126f9ddf550989ae4dc6f5cdb58475ae5f45cadbf"
     },
     {
       "path": "ABAEE_ADDITIVE_DYNAMICS_AND_EXACT_DIAMOND_RADIUS.md",
@@ -920,13 +920,18 @@
     },
     {
       "path": "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
-      "bytes": 4684,
-      "sha256": "1a7b263f3fcdf91d80528cae28327bf0d839af183e7b846b8779cd8d2a39f3af"
+      "bytes": 4965,
+      "sha256": "ff985b41d85e36cea17d935f3b6d5d66d6030ef06662f9b93a64b28a54132412"
+    },
+    {
+      "path": "FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md",
+      "bytes": 6241,
+      "sha256": "648cfbae5f85605406bd2d8233c0f79c6bf6c646a1d0aad7f873a895e00965e0"
     },
     {
       "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
-      "bytes": 8390,
-      "sha256": "dc59049d56717873cba9b399a52020bf4adc90a9c056a446a7afb09bfb8c9f83"
+      "bytes": 8807,
+      "sha256": "106b5dba1b5603173fdd85c8e35309db465fb3625bddc724c975b3ebde350885"
     },
     {
       "path": "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
@@ -990,8 +995,8 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "bytes": 250927,
-      "sha256": "e74bcfdcd92561c8976e26741cb0312effd1a5c9ba398bf553e29644ba18eb51"
+      "bytes": 251340,
+      "sha256": "22eb7df2355d36f737ae93149f54a70d9c83f2a138bfb45718aabd60d815a0bb"
     },
     {
       "path": "FRAMEWORK_SUPPORTING_AUDIT_AND_BATTERY.md",
@@ -5694,6 +5699,26 @@
       "sha256": "de5ae2eba294151ed0de9d3fd0f1f3224381935551b791f4d6371292e5534d23"
     },
     {
+      "path": "sources/external/fischer_2026_share/attachments/Project-2.toml",
+      "bytes": 958,
+      "sha256": "06e4ee9e13e5401ef31a685b27010e34af1f70459df1b4b218447911a750fc53"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/attachments/Project-3.toml",
+      "bytes": 332,
+      "sha256": "42e243f5a91492aa39e60edfd8cc73adc142f22e073511d22d5f72a5abb4098f"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/attachments/Project.toml",
+      "bytes": 257,
+      "sha256": "abbeddd30e15fdffa927aa8d453be8085bdb023a541f5145c4d51715e06c46b7"
+    },
+    {
+      "path": "sources/external/fischer_2026_share/attachments/noise_generators_71q.json",
+      "bytes": 166454,
+      "sha256": "b959851e1d6d03485b6003cf7d477ababeb0e7203b5251c77991e3666f275c49"
+    },
+    {
       "path": "sources/external/fischer_2026_share/get_circuit.jl",
       "bytes": 12023,
       "sha256": "9661f597ef43c98af25463818a245cfd05311d6feda4bd5e50f50b23745f360f"
@@ -7479,6 +7504,31 @@
       "sha256": "675a567c48697d7ff2dabf4d6afcce0babfeb67fd8c6db4509cd173e5ea4bf92"
     },
     {
+      "path": "verification/fischer_raw_export_manifest.json",
+      "bytes": 4991,
+      "sha256": "98532d499e57f8da1c38d714f4fe56b2269a1871c1c670d4ea296f2d25d540f2"
+    },
+    {
+      "path": "verification/fischer_raw_export_validate.py",
+      "bytes": 2266,
+      "sha256": "3913f0e60e60061c067c08be5054c873f59bc0d4af21fdb853b9a58d1571bfca"
+    },
+    {
+      "path": "verification/fischer_raw_export_validation.json",
+      "bytes": 4177,
+      "sha256": "6100e2f9f17410976f602dc5ed1d18ccd3b3b940db6abaa3312f25c5fde51bf1"
+    },
+    {
+      "path": "verification/fischer_raw_static_export.py",
+      "bytes": 6026,
+      "sha256": "c9013749625166417f05d10dccd07bc0bb4b1c252a57807ddd0649bfc21d3634"
+    },
+    {
+      "path": "verification/fischer_raw_static_export_test.py",
+      "bytes": 1407,
+      "sha256": "45784705f9ea0839fe52b53a48df63cc849dd6469e41b722c72a32d6a988ee49"
+    },
+    {
       "path": "verification/fischer_shared_tn_benchmark.csv",
       "bytes": 1676,
       "sha256": "b65b9813c566badd1dc7893dea3dfd4892753a5516ca25044ea2c4b938710783"
@@ -7595,8 +7645,8 @@
     },
     {
       "path": "verification/formalization_review_progress.json",
-      "bytes": 507773,
-      "sha256": "292e4aaee791c6cb73bf09bfe8f99bb79298694c1016f5c740f27c54659115a6"
+      "bytes": 508678,
+      "sha256": "11e3c46e48672d4060b1adb34e83f6655c0b9934a5b10f8d90482c11df229159"
     },
     {
       "path": "verification/formalization_review_receipts.json",
@@ -9335,8 +9385,8 @@
     },
     {
       "path": "verification/project_inventory.json",
-      "bytes": 1216488,
-      "sha256": "36f453b43798f038aecf4b32220dd32f4fb54a591d7cacfdaa02a4ee3aabdd2e"
+      "bytes": 1217381,
+      "sha256": "ffb9324a5a4bf4f5c88fdeb3d67fbfddc44876259bf436ef8d8085ad88b686aa"
     },
     {
       "path": "verification/project_inventory.py",
@@ -10515,8 +10565,8 @@
     },
     {
       "path": "verification/source_repass_progress.json",
-      "bytes": 586549,
-      "sha256": "cc23575cda1920ce7eaece9096c4c65aaaadc89487b57dd8095f597cf0a6928c"
+      "bytes": 589338,
+      "sha256": "88141201c78c90fa8227a44e2ac6c9a93bad5c54ff48ad2f0da566413cabda8c"
     },
     {
       "path": "verification/source_repass_tracker_test.py",

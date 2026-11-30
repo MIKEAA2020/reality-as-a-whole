@@ -1,10 +1,10 @@
 {
   "scope": "root and research Markdown; supplied transcripts and verification assets excluded",
   "note": "Risk phrases flag text for review, not falsity. Literal link scan does not validate anchors.",
-  "document_count": 932,
-  "bytes": 12187646,
-  "line_count": 109946,
-  "document_count_with_risk_phrases": 884,
+  "document_count": 933,
+  "bytes": 12194998,
+  "line_count": 109989,
+  "document_count_with_risk_phrases": 885,
   "broken_local_link_count": 0,
   "broken_local_links": [],
   "documents": [
@@ -5906,9 +5906,9 @@
     },
     {
       "path": "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
-      "sha256": "1a7b263f3fcdf91d80528cae28327bf0d839af183e7b846b8779cd8d2a39f3af",
-      "bytes": 4684,
-      "lines": 23,
+      "sha256": "ff985b41d85e36cea17d935f3b6d5d66d6030ef06662f9b93a64b28a54132412",
+      "bytes": 4965,
+      "lines": 25,
       "title": "Fischer 71-qubit raw-file access: compressed transfer and static prefix",
       "headings": [
         "Fischer 71-qubit raw-file access: compressed transfer and static prefix",
@@ -5918,19 +5918,41 @@
         "Correction to prior summary"
       ],
       "local_links": [
+        "FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md",
         "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
         "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md"
       ],
       "risk_phrase_lines": [
-        11,
-        19
+        13,
+        21
+      ]
+    },
+    {
+      "path": "FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md",
+      "sha256": "648cfbae5f85605406bd2d8233c0f79c6bf6c646a1d0aad7f873a895e00965e0",
+      "bytes": 6241,
+      "lines": 35,
+      "title": "Fischer 71q: non-executing raw-shot export",
+      "headings": [
+        "Fischer 71q: non-executing raw-shot export",
+        "Result",
+        "Input and method",
+        "Newly supplied attachments",
+        "Next analytical work"
+      ],
+      "local_links": [
+        "verification/fischer_raw_export_manifest.json",
+        "verification/fischer_raw_export_validation.json"
+      ],
+      "risk_phrase_lines": [
+        35
       ]
     },
     {
       "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
-      "sha256": "dc59049d56717873cba9b399a52020bf4adc90a9c056a446a7afb09bfb8c9f83",
-      "bytes": 8390,
-      "lines": 48,
+      "sha256": "106b5dba1b5603173fdd85c8e35309db465fb3625bddc724c975b3ebde350885",
+      "bytes": 8807,
+      "lines": 50,
       "title": "Delegation: Fischer quantum-chaos data and code",
       "headings": [
         "Delegation: Fischer quantum-chaos data and code",
@@ -5944,7 +5966,8 @@
         "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
-        "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md"
+        "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
+        "FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md"
       ],
       "risk_phrase_lines": [
         15,
@@ -6609,9 +6632,9 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "sha256": "e74bcfdcd92561c8976e26741cb0312effd1a5c9ba398bf553e29644ba18eb51",
-      "bytes": 250927,
-      "lines": 1896,
+      "sha256": "22eb7df2355d36f737ae93149f54a70d9c83f2a138bfb45718aabd60d815a0bb",
+      "bytes": 251340,
+      "lines": 1900,
       "title": "Framework source register and coverage",
       "headings": [
         "Framework source register and coverage",
@@ -6808,6 +6831,7 @@
         "FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md",
         "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
         "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
+        "FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md",
         "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
         "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
@@ -7782,6 +7806,9 @@
         "verification/finite_tetrahedral_zero_reference_test.py",
         "verification/finite_turning_counter.py",
         "verification/finite_winding_noise.py",
+        "verification/fischer_raw_export_validate.py",
+        "verification/fischer_raw_static_export.py",
+        "verification/fischer_raw_static_export_test.py",
         "verification/fischer_shared_tn_benchmark.py",
         "verification/fischer_shared_tn_benchmark_test.py",
         "verification/fixed_gap_source_clock.py",
@@ -8500,32 +8527,32 @@
         91,
         101,
         185,
-        253,
-        302,
-        336,
-        366,
-        414,
-        418,
-        449,
-        518,
-        619,
-        639,
-        652,
-        655,
+        254,
+        303,
+        337,
+        367,
+        415,
+        419,
+        450,
+        519,
+        620,
+        640,
+        653,
         656,
-        762,
-        766,
-        793,
-        798,
-        811,
-        814,
-        840,
-        892,
-        929,
-        938,
-        941,
-        944,
-        1019
+        657,
+        763,
+        767,
+        794,
+        799,
+        812,
+        815,
+        841,
+        893,
+        930,
+        939,
+        942,
+        945,
+        1020
       ]
     },
     {

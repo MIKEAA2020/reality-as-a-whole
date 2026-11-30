@@ -3444,7 +3444,26 @@
     {
       "path": "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
       "kind": "authored root document",
-      "sha256": "1a7b263f3fcdf91d80528cae28327bf0d839af183e7b846b8779cd8d2a39f3af",
+      "sha256": "ff985b41d85e36cea17d935f3b6d5d66d6030ef06662f9b93a64b28a54132412",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "FISCHER_71Q_NONEXECUTING_SHOT_EXPORT.md",
+      "kind": "authored root document",
+      "sha256": "648cfbae5f85605406bd2d8233c0f79c6bf6c646a1d0aad7f873a895e00965e0",
       "stages": {
         "audit": {
           "status": "unassessed_in_this_repass",
@@ -3463,7 +3482,7 @@
     {
       "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
       "kind": "authored root document",
-      "sha256": "dc59049d56717873cba9b399a52020bf4adc90a9c056a446a7afb09bfb8c9f83",
+      "sha256": "106b5dba1b5603173fdd85c8e35309db465fb3625bddc724c975b3ebde350885",
       "stages": {
         "audit": {
           "status": "unassessed_in_this_repass",
@@ -3710,7 +3729,7 @@
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
       "kind": "authored root document",
-      "sha256": "cc3825305c7625597b107be47b00933a4460a319be3154b022eb6e6738789a51",
+      "sha256": "e74bcfdcd92561c8976e26741cb0312effd1a5c9ba398bf553e29644ba18eb51",
       "stages": {
         "audit": {
           "status": "unassessed_in_this_repass",
@@ -18273,6 +18292,82 @@
       "path": "sources/external/fischer_2026_share/README_raw_data.ipynb",
       "kind": "external source artifact",
       "sha256": "de5ae2eba294151ed0de9d3fd0f1f3224381935551b791f4d6371292e5534d23",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/attachments/Project-2.toml",
+      "kind": "external source artifact",
+      "sha256": "06e4ee9e13e5401ef31a685b27010e34af1f70459df1b4b218447911a750fc53",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/attachments/Project-3.toml",
+      "kind": "external source artifact",
+      "sha256": "42e243f5a91492aa39e60edfd8cc73adc142f22e073511d22d5f72a5abb4098f",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/attachments/Project.toml",
+      "kind": "external source artifact",
+      "sha256": "abbeddd30e15fdffa927aa8d453be8085bdb023a541f5145c4d51715e06c46b7",
+      "stages": {
+        "audit": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "plan": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        },
+        "implemented": {
+          "status": "unassessed_in_this_repass",
+          "evidence": []
+        }
+      }
+    },
+    {
+      "path": "sources/external/fischer_2026_share/attachments/noise_generators_71q.json",
+      "kind": "external source artifact",
+      "sha256": "b959851e1d6d03485b6003cf7d477ababeb0e7203b5251c77991e3666f275c49",
       "stages": {
         "audit": {
           "status": "unassessed_in_this_repass",

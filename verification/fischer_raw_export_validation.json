@@ -1,0 +1,150 @@
+{
+  "input_sha256": "e602c8e7df54d9d84c81897476e7a9bebcca9389101bedcb4d719657c57fdd93",
+  "scope": "post-export consistency checks, not independent verification of source-to-row mapping or estimators",
+  "rows": [
+    {
+      "row": 0,
+      "label": "depth_0",
+      "num_steps": 0,
+      "b_val": 0.7853981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 1,
+      "label": "depth_7",
+      "num_steps": 7,
+      "b_val": 0.7853981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 2,
+      "label": "depth_14",
+      "num_steps": 14,
+      "b_val": 0.7853981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 3,
+      "label": "depth_21",
+      "num_steps": 21,
+      "b_val": 0.7853981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 4,
+      "label": "depth_28",
+      "num_steps": 28,
+      "b_val": 0.7853981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 5,
+      "label": "depth_35",
+      "num_steps": 35,
+      "b_val": 0.7853981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 6,
+      "label": "pi/4+-0.15",
+      "num_steps": 35,
+      "b_val": 0.6353981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 7,
+      "label": "pi/4+-0.1",
+      "num_steps": 35,
+      "b_val": 0.6853981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 8,
+      "label": "pi/4+-0.05",
+      "num_steps": 35,
+      "b_val": 0.7353981633974482,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 9,
+      "label": "pi/4+0.05",
+      "num_steps": 35,
+      "b_val": 0.8353981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 10,
+      "label": "pi/4+0.1",
+      "num_steps": 35,
+      "b_val": 0.8853981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 11,
+      "label": "pi/4+0.15",
+      "num_steps": 35,
+      "b_val": 0.9353981633974483,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 1024,
+      "distinct_outcome_counts_max": 1024,
+      "distinct_outcome_counts_mean": 1024.0
+    },
+    {
+      "row": 12,
+      "label": "trex",
+      "num_steps": null,
+      "b_val": null,
+      "randomizations": 256,
+      "total_shots": 262144,
+      "distinct_outcome_counts_min": 651,
+      "distinct_outcome_counts_max": 854,
+      "distinct_outcome_counts_mean": 733.6171875
+    }
+  ],
+  "total_shots": 3407872
+}
