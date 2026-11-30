@@ -2,7 +2,7 @@
   "scope": "Tracked and non-ignored files with .md, .py, .m, .txt or .pdf suffixes; an overinclusive file-level queue, not an enumeration of distinct theorems. Other files, ignored caches and absent originals are not reviewed by this tracker.",
   "semantics": "not_rechecked_in_this_sweep does not erase prior audits. selected_claims_reviewed means only the listed scope, not a complete file audit. A reviewed-file or evidence hash change marks the receipt stale; tests are not independent proof.",
   "counts": {
-    "not_rechecked_in_this_sweep": 1951,
+    "not_rechecked_in_this_sweep": 1952,
     "selected_claims_reviewed": 49
   },
   "records": [
@@ -1122,8 +1122,14 @@
       "receipt": null
     },
     {
+      "path": "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
+      "sha256": "1a7b263f3fcdf91d80528cae28327bf0d839af183e7b846b8779cd8d2a39f3af",
+      "status": "not_rechecked_in_this_sweep",
+      "receipt": null
+    },
+    {
       "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
-      "sha256": "9913f26551bf68fe0506f37021d7d14a5fdc1cad182e261012fa787bb2d3e1ce",
+      "sha256": "dc59049d56717873cba9b399a52020bf4adc90a9c056a446a7afb09bfb8c9f83",
       "status": "not_rechecked_in_this_sweep",
       "receipt": null
     },

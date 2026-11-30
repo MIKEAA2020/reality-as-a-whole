@@ -44,3 +44,5 @@ Best transfer back: attach or put in the connected Dropbox the report, member li
 **Shared-folder continuation:** the user-supplied README documents `h_stored=2h_paper`; partial precomputed simulation comparisons and exact remaining data needs are recorded in [the TN benchmark audit](FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md). The raw hardware and mitigation analysis has not yet been performed.
 
 **Raw-file update:** the user shared `kicked_ising_h0.1_71q.pkl`, but at 743,766,875 bytes it exceeds the connector's 100 MiB transfer limit. Split byte-for-byte into 80 MiB parts and supply whole-file and per-part SHA-256s, or produce a small validated non-executable export in an appropriately isolated environment. The original file was not accessed or analyzed in this session.
+
+**Compressed transfer continuation:** the new user-supplied ZIP was retrieved, CRC checked and hashed; the member was statically inspected only in part, not unpickled. See [raw access and safety report](FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md). The raw-shot reanalysis and plot remain open.

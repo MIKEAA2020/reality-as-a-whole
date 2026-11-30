@@ -1,7 +1,7 @@
 {
   "scope": "Tracked plus non-ignored untracked files present at generation, excluding this manifest itself; no claim of semantic audit.",
-  "base_head": "a011cf5625bed1f57afd1b94edaa48b27e69547e",
-  "file_count": 2578,
+  "base_head": "c5213dd705b3275b40829d7323c0acededb701ee",
+  "file_count": 2580,
   "files": [
     {
       "path": ".gitattributes",
@@ -919,9 +919,14 @@
       "sha256": "379f199efe4be9692188dba980fc06b930a74377dc3fc2dc2e3ee7843c8d5d06"
     },
     {
+      "path": "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
+      "bytes": 4684,
+      "sha256": "1a7b263f3fcdf91d80528cae28327bf0d839af183e7b846b8779cd8d2a39f3af"
+    },
+    {
       "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
-      "bytes": 8090,
-      "sha256": "9913f26551bf68fe0506f37021d7d14a5fdc1cad182e261012fa787bb2d3e1ce"
+      "bytes": 8390,
+      "sha256": "dc59049d56717873cba9b399a52020bf4adc90a9c056a446a7afb09bfb8c9f83"
     },
     {
       "path": "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
@@ -985,8 +990,8 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "bytes": 250750,
-      "sha256": "cc3825305c7625597b107be47b00933a4460a319be3154b022eb6e6738789a51"
+      "bytes": 250927,
+      "sha256": "e74bcfdcd92561c8976e26741cb0312effd1a5c9ba398bf553e29644ba18eb51"
     },
     {
       "path": "FRAMEWORK_SUPPORTING_AUDIT_AND_BATTERY.md",
@@ -4419,6 +4424,11 @@
       "sha256": "b4450917488c47178af775834274eb27bec280335572451cd1360446dc3fd0c7"
     },
     {
+      "path": "dropbox/kicked_ising_h0.1_71q.pkl.zip",
+      "bytes": 98568430,
+      "sha256": "0d004dcfb98cb3ad8b359cee3386a51536d69ef3dd1f0865125e5e6bcae86b18"
+    },
+    {
       "path": "identity-and-whole-thesis.md",
       "bytes": 24496,
       "sha256": "ecd2d289420f3e5c838d3ef183e74a233544859c0cd09f31ac3da46ce87622a5"
@@ -7585,8 +7595,8 @@
     },
     {
       "path": "verification/formalization_review_progress.json",
-      "bytes": 507542,
-      "sha256": "237917eb960676021ff8abac9182d1517305c7625bf29a9e595a53199b3db9b5"
+      "bytes": 507773,
+      "sha256": "292e4aaee791c6cb73bf09bfe8f99bb79298694c1016f5c740f27c54659115a6"
     },
     {
       "path": "verification/formalization_review_receipts.json",
@@ -9326,7 +9336,7 @@
     {
       "path": "verification/project_inventory.json",
       "bytes": 1216488,
-      "sha256": "50a522651a634d547d79c9c8f115d89d2aa2d92679fdeaa8a3468168cdc707d4"
+      "sha256": "36f453b43798f038aecf4b32220dd32f4fb54a591d7cacfdaa02a4ee3aabdd2e"
     },
     {
       "path": "verification/project_inventory.py",
@@ -10505,8 +10515,8 @@
     },
     {
       "path": "verification/source_repass_progress.json",
-      "bytes": 586005,
-      "sha256": "9c002ec1d463d2ef8e1bd74b6f5db8af4f834cbe52a41ee533dd740dc28e5a00"
+      "bytes": 586549,
+      "sha256": "cc23575cda1920ce7eaece9096c4c65aaaadc89487b57dd8095f597cf0a6928c"
     },
     {
       "path": "verification/source_repass_tracker_test.py",

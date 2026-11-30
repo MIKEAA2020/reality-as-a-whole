@@ -1,10 +1,10 @@
 {
   "scope": "root and research Markdown; supplied transcripts and verification assets excluded",
   "note": "Risk phrases flag text for review, not falsity. Literal link scan does not validate anchors.",
-  "document_count": 931,
-  "bytes": 12182485,
-  "line_count": 109920,
-  "document_count_with_risk_phrases": 883,
+  "document_count": 932,
+  "bytes": 12187646,
+  "line_count": 109946,
+  "document_count_with_risk_phrases": 884,
   "broken_local_link_count": 0,
   "broken_local_links": [],
   "documents": [
@@ -5905,10 +5905,32 @@
       ]
     },
     {
+      "path": "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
+      "sha256": "1a7b263f3fcdf91d80528cae28327bf0d839af183e7b846b8779cd8d2a39f3af",
+      "bytes": 4684,
+      "lines": 23,
+      "title": "Fischer 71-qubit raw-file access: compressed transfer and static prefix",
+      "headings": [
+        "Fischer 71-qubit raw-file access: compressed transfer and static prefix",
+        "Result and integrity limits",
+        "What was actually inspected",
+        "What remains and next steps",
+        "Correction to prior summary"
+      ],
+      "local_links": [
+        "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
+        "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md"
+      ],
+      "risk_phrase_lines": [
+        11,
+        19
+      ]
+    },
+    {
       "path": "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
-      "sha256": "9913f26551bf68fe0506f37021d7d14a5fdc1cad182e261012fa787bb2d3e1ce",
-      "bytes": 8090,
-      "lines": 46,
+      "sha256": "dc59049d56717873cba9b399a52020bf4adc90a9c056a446a7afb09bfb8c9f83",
+      "bytes": 8390,
+      "lines": 48,
       "title": "Delegation: Fischer quantum-chaos data and code",
       "headings": [
         "Delegation: Fischer quantum-chaos data and code",
@@ -5921,7 +5943,8 @@
       "local_links": [
         "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
-        "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md"
+        "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
+        "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md"
       ],
       "risk_phrase_lines": [
         15,
@@ -6586,9 +6609,9 @@
     },
     {
       "path": "FRAMEWORK_SOURCE_REGISTER.md",
-      "sha256": "cc3825305c7625597b107be47b00933a4460a319be3154b022eb6e6738789a51",
-      "bytes": 250750,
-      "lines": 1895,
+      "sha256": "e74bcfdcd92561c8976e26741cb0312effd1a5c9ba398bf553e29644ba18eb51",
+      "bytes": 250927,
+      "lines": 1896,
       "title": "Framework source register and coverage",
       "headings": [
         "Framework source register and coverage",
@@ -6784,6 +6807,7 @@
         "FIRST_PERSONAL_GIVENNESS_AND_FIELD_INDIVIDUATION_AUDIT.md",
         "FIRST_PERSON_POSITIVE_WITNESS_AND_SUBJECT_CENSUS_LIMIT.md",
         "FISCHER_2025_SUPPLIED_SUPPLEMENT_ACCESS_FOLLOWUP.md",
+        "FISCHER_71Q_COMPRESSED_RAW_ACCESS_AND_SAFETY.md",
         "FISCHER_DATA_DELEGATION_AND_FIXED_ANALYSIS_PLAN.md",
         "FISCHER_GITHUB_DATA_RELEASE_ACCESS_STATUS.md",
         "FISCHER_SHARED_TN_BENCHMARK_AND_CONVENTION_AUDIT.md",
@@ -8476,32 +8500,32 @@
         91,
         101,
         185,
-        252,
-        301,
-        335,
-        365,
-        413,
-        417,
-        448,
-        517,
-        618,
-        638,
-        651,
-        654,
+        253,
+        302,
+        336,
+        366,
+        414,
+        418,
+        449,
+        518,
+        619,
+        639,
+        652,
         655,
-        761,
-        765,
-        792,
-        797,
-        810,
-        813,
-        839,
-        891,
-        928,
-        937,
-        940,
-        943,
-        1018
+        656,
+        762,
+        766,
+        793,
+        798,
+        811,
+        814,
+        840,
+        892,
+        929,
+        938,
+        941,
+        944,
+        1019
       ]
     },
     {
